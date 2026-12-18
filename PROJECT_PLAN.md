@@ -24,7 +24,7 @@ Our questions are:
 4. Can synthetic images replace some real images when the total training set size stays constant?
 5. Are any gains consistent across classes and repeat runs?
 
-This plan develops the proposal in our presentation, `Can_Fake_Images_Improve_Real_Models.pdf`, by Jeffkim Kimo and Md. Hasibuzzaman Sarker. The PDF is kept locally and is not included in the repository. The presentation calls for a real-only baseline, generated images for the same classes, quality checks, increasing synthetic ratios, the same model architecture, and evaluation on the same real test set. It identifies CIFAR-10 as the starting dataset.
+This plan develops the proposal in our presentation, `Can_Fake_Images_Improve_Real_Models.pdf`, prepared by both teammates. The PDF is kept locally and is not included in the repository. The presentation calls for a real-only baseline, generated images for the same classes, quality checks, increasing synthetic ratios, the same model architecture, and evaluation on the same real test set. It identifies CIFAR-10 as the starting dataset.
 
 ## Dataset scope
 
@@ -110,7 +110,7 @@ These assignments are **proposed** from the names in the presentation and can be
 
 | Teammate | Primary ownership | Cross-review |
 | --- | --- | --- |
-| Jeffkim Kimo | Dataset split, generation prompts, candidate images, quality review, and selection manifests. | Check training settings and confirm test data never enters training or selection. |
+| Data preparation lead | Dataset split, generation prompts, candidate images, quality review, and selection manifests. | Check training settings and confirm test data never enters training or selection. |
 | Md. Hasibuzzaman Sarker | Real-only baseline, training/evaluation pipeline, repeat runs, plots, and result tables. | Check synthetic labels, filtering rules, and fairness of strategy comparisons. |
 | Both | Approve the frozen protocol, inspect a shared image sample, interpret results, and write the report and presentation. | Review each other's results before publication. |
 
@@ -320,7 +320,7 @@ The user preferred the original slide 2 explanation over the comparison table. R
 
 ### D32 — Equal seven-slide speaking blocks (November 30, 2026)
 
-The user assigned the first seven project slides to Jeffkim and the last seven to Hasib. Updated the open Presentation 2’s speaker-note headers and slide speaker labels accordingly: slides 1–7 Jeffkim, slides 8–14 Hasib. The separate slide 15 Q&A remains assigned to both. Only presentation delivery assignments changed; Hasib’s responsible-reviewer role and proposed project-work responsibilities remain unchanged. PowerPoint showed Saved; changed note headers and visible speaker labels were checked.
+The user assigned the first seven project slides to the first presenter and the last seven to Hasib. Updated the open Presentation 2’s speaker-note headers and slide speaker labels accordingly: slides 1–7 first presenter, slides 8–14 Hasib. The separate slide 15 Q&A remains assigned to both. Only presentation delivery assignments changed; Hasib’s responsible-reviewer role and proposed project-work responsibilities remain unchanged. PowerPoint showed Saved; changed note headers and visible speaker labels were checked.
 
 ### D33 — Fixed-total replacement study after presentation feedback (December 1, 2026)
 

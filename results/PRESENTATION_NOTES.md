@@ -65,4 +65,4 @@ The replacement and three-seed comparison are now completed. Next, generate a la
 
 ## Final speaker assignments
 
-Per the team’s requested split: Jeffkim presents project slides 1–7; Hasib presents slides 8–14. The additional slide 15 is Q&A for both presenters. Speaker labels and note headers were updated in the currently open Presentation 2. Both partners should prepare to answer questions about the whole project.
+Per the team’s requested split, the first presenter covers project slides 1–7; Hasib presents slides 8–14. The additional slide 15 is Q&A for both presenters. Speaker labels and note headers were updated in the currently open Presentation 2. Both partners should prepare to answer questions about the whole project.
