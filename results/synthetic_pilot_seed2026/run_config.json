@@ -1,0 +1,729 @@
+{
+  "model_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "base_seed": 2026,
+  "images_per_class": 10,
+  "inference_steps": 25,
+  "guidance_scale": 7.5,
+  "original_size": [
+    512,
+    512
+  ],
+  "training_size": [
+    32,
+    32
+  ],
+  "resize_method": "Pillow LANCZOS",
+  "negative_prompt": "drawing, cartoon, illustration, text, watermark, collage, distorted object",
+  "gpu": "Tesla T4",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "diffusers": "0.35.1",
+    "transformers": "4.57.1",
+    "accelerate": "1.11.0",
+    "safetensors": "0.8.0",
+    "Pillow": "11.3.0"
+  },
+  "tasks": [
+    {
+      "image_id": "00_airplane_000",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of a single airplane on an airport runway, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2026
+    },
+    {
+      "image_id": "00_airplane_001",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of a single airplane flying through a cloudy sky, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2027
+    },
+    {
+      "image_id": "00_airplane_002",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of a single airplane on an airport apron, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2028
+    },
+    {
+      "image_id": "00_airplane_003",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of a single airplane taking off above a runway, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2029
+    },
+    {
+      "image_id": "00_airplane_004",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of a single airplane flying above a coastline, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2030
+    },
+    {
+      "image_id": "00_airplane_005",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of a single airplane on an airport runway, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2031
+    },
+    {
+      "image_id": "00_airplane_006",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of a single airplane flying through a cloudy sky, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2032
+    },
+    {
+      "image_id": "00_airplane_007",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of a single airplane on an airport apron, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2033
+    },
+    {
+      "image_id": "00_airplane_008",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of a single airplane taking off above a runway, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2034
+    },
+    {
+      "image_id": "00_airplane_009",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of a single airplane flying above a coastline, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2035
+    },
+    {
+      "image_id": "01_automobile_000",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of a single car on a residential street, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2036
+    },
+    {
+      "image_id": "01_automobile_001",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of a single car in a parking lot, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2037
+    },
+    {
+      "image_id": "01_automobile_002",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of a single car on a country road, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2038
+    },
+    {
+      "image_id": "01_automobile_003",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of a single car beside a city sidewalk, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2039
+    },
+    {
+      "image_id": "01_automobile_004",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of a single car on a road through hills, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2040
+    },
+    {
+      "image_id": "01_automobile_005",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of a single car on a residential street, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2041
+    },
+    {
+      "image_id": "01_automobile_006",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of a single car in a parking lot, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2042
+    },
+    {
+      "image_id": "01_automobile_007",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of a single car on a country road, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2043
+    },
+    {
+      "image_id": "01_automobile_008",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of a single car beside a city sidewalk, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2044
+    },
+    {
+      "image_id": "01_automobile_009",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of a single car on a road through hills, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2045
+    },
+    {
+      "image_id": "02_bird_000",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of a single bird perched on a branch, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2046
+    },
+    {
+      "image_id": "02_bird_001",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of a single bird standing on grass, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2047
+    },
+    {
+      "image_id": "02_bird_002",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of a single bird flying over a field, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2048
+    },
+    {
+      "image_id": "02_bird_003",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of a single bird perched on a fence, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2049
+    },
+    {
+      "image_id": "02_bird_004",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of a single bird standing near a pond, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2050
+    },
+    {
+      "image_id": "02_bird_005",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of a single bird perched on a branch, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2051
+    },
+    {
+      "image_id": "02_bird_006",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of a single bird standing on grass, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2052
+    },
+    {
+      "image_id": "02_bird_007",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of a single bird flying over a field, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2053
+    },
+    {
+      "image_id": "02_bird_008",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of a single bird perched on a fence, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2054
+    },
+    {
+      "image_id": "02_bird_009",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of a single bird standing near a pond, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2055
+    },
+    {
+      "image_id": "03_cat_000",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of a single cat sitting on a sofa, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2056
+    },
+    {
+      "image_id": "03_cat_001",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of a single cat standing in a garden, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2057
+    },
+    {
+      "image_id": "03_cat_002",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of a single cat resting near a window, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2058
+    },
+    {
+      "image_id": "03_cat_003",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of a single cat sitting on a doorstep, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2059
+    },
+    {
+      "image_id": "03_cat_004",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of a single cat walking across a yard, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2060
+    },
+    {
+      "image_id": "03_cat_005",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of a single cat sitting on a sofa, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2061
+    },
+    {
+      "image_id": "03_cat_006",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of a single cat standing in a garden, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2062
+    },
+    {
+      "image_id": "03_cat_007",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of a single cat resting near a window, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2063
+    },
+    {
+      "image_id": "03_cat_008",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of a single cat sitting on a doorstep, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2064
+    },
+    {
+      "image_id": "03_cat_009",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of a single cat walking across a yard, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2065
+    },
+    {
+      "image_id": "04_deer_000",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of a single deer standing in a meadow, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2066
+    },
+    {
+      "image_id": "04_deer_001",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of a single deer walking near trees, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2067
+    },
+    {
+      "image_id": "04_deer_002",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of a single deer standing on a hillside, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2068
+    },
+    {
+      "image_id": "04_deer_003",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of a single deer grazing in a clearing, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2069
+    },
+    {
+      "image_id": "04_deer_004",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of a single deer standing beside a woodland path, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2070
+    },
+    {
+      "image_id": "04_deer_005",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of a single deer standing in a meadow, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2071
+    },
+    {
+      "image_id": "04_deer_006",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of a single deer walking near trees, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2072
+    },
+    {
+      "image_id": "04_deer_007",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of a single deer standing on a hillside, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2073
+    },
+    {
+      "image_id": "04_deer_008",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of a single deer grazing in a clearing, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2074
+    },
+    {
+      "image_id": "04_deer_009",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of a single deer standing beside a woodland path, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2075
+    },
+    {
+      "image_id": "05_dog_000",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of a single dog standing in a park, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2076
+    },
+    {
+      "image_id": "05_dog_001",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of a single dog sitting on a porch, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2077
+    },
+    {
+      "image_id": "05_dog_002",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of a single dog walking on a path, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2078
+    },
+    {
+      "image_id": "05_dog_003",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of a single dog standing in a backyard, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2079
+    },
+    {
+      "image_id": "05_dog_004",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of a single dog sitting on a living room rug, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2080
+    },
+    {
+      "image_id": "05_dog_005",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of a single dog standing in a park, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2081
+    },
+    {
+      "image_id": "05_dog_006",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of a single dog sitting on a porch, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2082
+    },
+    {
+      "image_id": "05_dog_007",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of a single dog walking on a path, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2083
+    },
+    {
+      "image_id": "05_dog_008",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of a single dog standing in a backyard, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2084
+    },
+    {
+      "image_id": "05_dog_009",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of a single dog sitting on a living room rug, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2085
+    },
+    {
+      "image_id": "06_frog_000",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of a single frog sitting on a leaf, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2086
+    },
+    {
+      "image_id": "06_frog_001",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of a single frog standing on a rock near water, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2087
+    },
+    {
+      "image_id": "06_frog_002",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of a single frog sitting beside a pond, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2088
+    },
+    {
+      "image_id": "06_frog_003",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of a single frog sitting on damp soil, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2089
+    },
+    {
+      "image_id": "06_frog_004",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of a single frog resting on moss, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2090
+    },
+    {
+      "image_id": "06_frog_005",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of a single frog sitting on a leaf, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2091
+    },
+    {
+      "image_id": "06_frog_006",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of a single frog standing on a rock near water, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2092
+    },
+    {
+      "image_id": "06_frog_007",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of a single frog sitting beside a pond, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2093
+    },
+    {
+      "image_id": "06_frog_008",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of a single frog sitting on damp soil, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2094
+    },
+    {
+      "image_id": "06_frog_009",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of a single frog resting on moss, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2095
+    },
+    {
+      "image_id": "07_horse_000",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of a single horse standing in a pasture, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2096
+    },
+    {
+      "image_id": "07_horse_001",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of a single horse walking near a stable, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2097
+    },
+    {
+      "image_id": "07_horse_002",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of a single horse grazing in a field, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2098
+    },
+    {
+      "image_id": "07_horse_003",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of a single horse standing beside a fence, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2099
+    },
+    {
+      "image_id": "07_horse_004",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of a single horse walking on a rural path, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2100
+    },
+    {
+      "image_id": "07_horse_005",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of a single horse standing in a pasture, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2101
+    },
+    {
+      "image_id": "07_horse_006",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of a single horse walking near a stable, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2102
+    },
+    {
+      "image_id": "07_horse_007",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of a single horse grazing in a field, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2103
+    },
+    {
+      "image_id": "07_horse_008",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of a single horse standing beside a fence, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2104
+    },
+    {
+      "image_id": "07_horse_009",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of a single horse walking on a rural path, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2105
+    },
+    {
+      "image_id": "08_ship_000",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of a single ship sailing on the sea, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2106
+    },
+    {
+      "image_id": "08_ship_001",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of a single ship in a harbor, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2107
+    },
+    {
+      "image_id": "08_ship_002",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of a single ship near a coastline, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2108
+    },
+    {
+      "image_id": "08_ship_003",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of a single ship on calm open water, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2109
+    },
+    {
+      "image_id": "08_ship_004",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of a single ship approaching a port, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2110
+    },
+    {
+      "image_id": "08_ship_005",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of a single ship sailing on the sea, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2111
+    },
+    {
+      "image_id": "08_ship_006",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of a single ship in a harbor, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2112
+    },
+    {
+      "image_id": "08_ship_007",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of a single ship near a coastline, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2113
+    },
+    {
+      "image_id": "08_ship_008",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of a single ship on calm open water, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2114
+    },
+    {
+      "image_id": "08_ship_009",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of a single ship approaching a port, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2115
+    },
+    {
+      "image_id": "09_truck_000",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of a single truck on a highway, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2116
+    },
+    {
+      "image_id": "09_truck_001",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of a single truck parked beside a warehouse, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2117
+    },
+    {
+      "image_id": "09_truck_002",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of a single truck on a rural road, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2118
+    },
+    {
+      "image_id": "09_truck_003",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of a single truck in a loading area, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2119
+    },
+    {
+      "image_id": "09_truck_004",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of a single truck on a city street, in daylight, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2120
+    },
+    {
+      "image_id": "09_truck_005",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of a single truck on a highway, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2121
+    },
+    {
+      "image_id": "09_truck_006",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of a single truck parked beside a warehouse, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2122
+    },
+    {
+      "image_id": "09_truck_007",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of a single truck on a rural road, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2123
+    },
+    {
+      "image_id": "09_truck_008",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of a single truck in a loading area, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2124
+    },
+    {
+      "image_id": "09_truck_009",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of a single truck on a city street, in soft overcast light, the whole object visible, ordinary background, the object clearly recognizable.",
+      "seed": 2125
+    }
+  ]
+}

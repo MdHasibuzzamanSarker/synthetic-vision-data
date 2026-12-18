@@ -1,0 +1,64 @@
+{
+  "experiment": "seed_43/real_plus_100_synthetic",
+  "training_seed": 43,
+  "split_seed": 42,
+  "split_sha256": "247d5c65e4d427008038e79862f23f8f183a8f600033b4ddba056abd1ccc5b54",
+  "selection_manifest_sha256": "12d2aaf7fc64434a4199c4d9b8a482bb0f509260c485695a1b10985a687b8ba7",
+  "initial_weights_sha256": "b93c9b5400f8912d25a5de407c8dbb768208286505ec27806431a6506b3f9c29",
+  "train_images": 5100,
+  "real_training_images": 5000,
+  "synthetic_training_images": 100,
+  "validation_images": 1000,
+  "epochs": 3,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "optimizer_steps": 240,
+  "normalization_mean": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "normalization_std": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "augmentation": false,
+  "model": "Sequential(\n  (0): Conv2d(3, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n  (1): ReLU()\n  (2): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)\n  (3): Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n  (4): ReLU()\n  (5): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)\n  (6): Flatten(start_dim=1, end_dim=-1)\n  (7): Linear(in_features=4096, out_features=128, bias=True)\n  (8): ReLU()\n  (9): Linear(in_features=128, out_features=10, bias=True)\n)",
+  "torch_version": "2.14.1+cu130",
+  "torchvision_version": "0.29.1+cu130",
+  "pillow_version": "11.3.0",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "training_seconds": 5.603328491999946,
+  "best_epoch": 3,
+  "best_validation_accuracy": 0.471,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.917023513176862,
+      "train_accuracy": 0.3205882352941177,
+      "val_loss": 1.6859443645477294,
+      "val_accuracy": 0.422,
+      "optimizer_steps": 80
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.5273865524927774,
+      "train_accuracy": 0.45,
+      "val_loss": 1.5055134363174438,
+      "val_accuracy": 0.462,
+      "optimizer_steps": 160
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.333478012084961,
+      "train_accuracy": 0.5219607843137255,
+      "val_loss": 1.44926202583313,
+      "val_accuracy": 0.471,
+      "optimizer_steps": 240
+    }
+  ],
+  "review_status": "Prepared by Codex; Hasib personal sign-off pending; exploratory repeated pilot"
+}

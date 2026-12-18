@@ -1,0 +1,64 @@
+{
+  "experiment": "real_plus_100_synthetic",
+  "training_seed": 42,
+  "split_seed": 42,
+  "split_sha256": "247d5c65e4d427008038e79862f23f8f183a8f600033b4ddba056abd1ccc5b54",
+  "selection_manifest_sha256": "c5bc427933fc0b5758a117c4f6d76880e6d04795ba9765cb6e8bea729de178a7",
+  "initial_weights_sha256": "b07711e93ab284ab9874465d65f3594037c74487f478afe5418a8d5746d971eb",
+  "train_images": 5100,
+  "real_training_images": 5000,
+  "synthetic_training_images": 100,
+  "validation_images": 1000,
+  "epochs": 3,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "optimizer_steps": 240,
+  "normalization_mean": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "normalization_std": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "augmentation": false,
+  "model": "Sequential(\n  (0): Conv2d(3, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n  (1): ReLU()\n  (2): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)\n  (3): Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n  (4): ReLU()\n  (5): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)\n  (6): Flatten(start_dim=1, end_dim=-1)\n  (7): Linear(in_features=4096, out_features=128, bias=True)\n  (8): ReLU()\n  (9): Linear(in_features=128, out_features=10, bias=True)\n)",
+  "torch_version": "2.14.1+cu130",
+  "torchvision_version": "0.29.1+cu130",
+  "pillow_version": "11.3.0",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "training_seconds": 5.588703111000541,
+  "best_epoch": 3,
+  "best_validation_accuracy": 0.493,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.9232134903178495,
+      "train_accuracy": 0.307843137254902,
+      "val_loss": 1.7247597827911376,
+      "val_accuracy": 0.381,
+      "optimizer_steps": 80
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.557132193995457,
+      "train_accuracy": 0.4392156862745098,
+      "val_loss": 1.5317769470214844,
+      "val_accuracy": 0.481,
+      "optimizer_steps": 160
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.3687072138692817,
+      "train_accuracy": 0.515686274509804,
+      "val_loss": 1.4190585651397705,
+      "val_accuracy": 0.493,
+      "optimizer_steps": 240
+    }
+  ],
+  "review_status": "AI-reviewed only; human partner check pending; exploratory training"
+}

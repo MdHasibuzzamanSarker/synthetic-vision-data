@@ -1,0 +1,101 @@
+image_id,class_id,class_name,training_path,class_valid,quality_pass,notes,responsible_reviewer,prepared_by
+v3_09_truck_000,9,truck,images32/v3_09_truck_000.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_001,9,truck,images32/v3_09_truck_001.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_002,9,truck,images32/v3_09_truck_002.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_003,9,truck,images32/v3_09_truck_003.png,yes,no,Cab/front cropped; cargo body dominates the 32-pixel copy.,Hasib,Codex visual inspection
+v3_09_truck_004,9,truck,images32/v3_09_truck_004.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_005,9,truck,images32/v3_09_truck_005.png,no,no,Van-like silhouette; truck identity uncertain at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_006,9,truck,images32/v3_09_truck_006.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_007,9,truck,images32/v3_09_truck_007.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_008,9,truck,images32/v3_09_truck_008.png,no,no,Delivery-van silhouette; truck identity uncertain at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_009,9,truck,images32/v3_09_truck_009.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_010,9,truck,images32/v3_09_truck_010.png,yes,no,Cab cropped at image edge; trailer dominates.,Hasib,Codex visual inspection
+v3_09_truck_011,9,truck,images32/v3_09_truck_011.png,yes,no,Pickup front cropped at image edge.,Hasib,Codex visual inspection
+v3_09_truck_012,9,truck,images32/v3_09_truck_012.png,yes,no,Distant subject too small for useful 32-pixel identity.,Hasib,Codex visual inspection
+v3_09_truck_013,9,truck,images32/v3_09_truck_013.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_014,9,truck,images32/v3_09_truck_014.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_015,9,truck,images32/v3_09_truck_015.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_016,9,truck,images32/v3_09_truck_016.png,yes,no,Multiple overlapping pickups obscure a single subject.,Hasib,Codex visual inspection
+v3_09_truck_017,9,truck,images32/v3_09_truck_017.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_018,9,truck,images32/v3_09_truck_018.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_019,9,truck,images32/v3_09_truck_019.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_020,9,truck,images32/v3_09_truck_020.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_021,9,truck,images32/v3_09_truck_021.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_022,9,truck,images32/v3_09_truck_022.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_023,9,truck,images32/v3_09_truck_023.png,yes,no,Trailer rear dominates; cab not recognizable at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_024,9,truck,images32/v3_09_truck_024.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_025,9,truck,images32/v3_09_truck_025.png,yes,no,Multiple overlapping vehicles and foreground crop.,Hasib,Codex visual inspection
+v3_09_truck_026,9,truck,images32/v3_09_truck_026.png,yes,no,Pickup front cropped at image edge.,Hasib,Codex visual inspection
+v3_09_truck_027,9,truck,images32/v3_09_truck_027.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_028,9,truck,images32/v3_09_truck_028.png,yes,no,Cargo body cropped at right edge.,Hasib,Codex visual inspection
+v3_09_truck_029,9,truck,images32/v3_09_truck_029.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_030,9,truck,images32/v3_09_truck_030.png,yes,no,Truck front cropped at left edge.,Hasib,Codex visual inspection
+v3_09_truck_031,9,truck,images32/v3_09_truck_031.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_032,9,truck,images32/v3_09_truck_032.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_033,9,truck,images32/v3_09_truck_033.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_034,9,truck,images32/v3_09_truck_034.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_035,9,truck,images32/v3_09_truck_035.png,yes,no,Distant subject too small at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_036,9,truck,images32/v3_09_truck_036.png,yes,no,Pickup rear cropped at right edge.,Hasib,Codex visual inspection
+v3_09_truck_037,9,truck,images32/v3_09_truck_037.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_038,9,truck,images32/v3_09_truck_038.png,yes,no,Multiple trucks; secondary truck cropped.,Hasib,Codex visual inspection
+v3_09_truck_039,9,truck,images32/v3_09_truck_039.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_040,9,truck,images32/v3_09_truck_040.png,yes,no,Truck front cropped at left edge.,Hasib,Codex visual inspection
+v3_09_truck_041,9,truck,images32/v3_09_truck_041.png,yes,no,Multiple overlapping cropped pickups.,Hasib,Codex visual inspection
+v3_09_truck_042,9,truck,images32/v3_09_truck_042.png,yes,no,Distant subject too small at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_043,9,truck,images32/v3_09_truck_043.png,no,no,Van-like vehicle; truck identity uncertain.,Hasib,Codex visual inspection
+v3_09_truck_044,9,truck,images32/v3_09_truck_044.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_045,9,truck,images32/v3_09_truck_045.png,yes,no,Truck front cropped at left edge.,Hasib,Codex visual inspection
+v3_09_truck_046,9,truck,images32/v3_09_truck_046.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_047,9,truck,images32/v3_09_truck_047.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_048,9,truck,images32/v3_09_truck_048.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_049,9,truck,images32/v3_09_truck_049.png,yes,no,Multiple overlapping trucks.,Hasib,Codex visual inspection
+v3_09_truck_050,9,truck,images32/v3_09_truck_050.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_051,9,truck,images32/v3_09_truck_051.png,yes,no,Pickup front cropped at left edge.,Hasib,Codex visual inspection
+v3_09_truck_052,9,truck,images32/v3_09_truck_052.png,yes,no,Distant truck too small at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_053,9,truck,images32/v3_09_truck_053.png,no,no,Bus-like vehicle rather than clear truck.,Hasib,Codex visual inspection
+v3_09_truck_054,9,truck,images32/v3_09_truck_054.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_055,9,truck,images32/v3_09_truck_055.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_056,9,truck,images32/v3_09_truck_056.png,yes,no,Pickup front cropped at left edge.,Hasib,Codex visual inspection
+v3_09_truck_057,9,truck,images32/v3_09_truck_057.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_058,9,truck,images32/v3_09_truck_058.png,yes,no,Rear cargo panel dominates; truck identity weak at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_059,9,truck,images32/v3_09_truck_059.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_060,9,truck,images32/v3_09_truck_060.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_061,9,truck,images32/v3_09_truck_061.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_062,9,truck,images32/v3_09_truck_062.png,no,no,Road scene with no visible truck.,Hasib,Codex visual inspection
+v3_09_truck_063,9,truck,images32/v3_09_truck_063.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_064,9,truck,images32/v3_09_truck_064.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_065,9,truck,images32/v3_09_truck_065.png,yes,no,Rear cargo body dominates; cab too small at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_066,9,truck,images32/v3_09_truck_066.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_067,9,truck,images32/v3_09_truck_067.png,yes,no,Tractor front cropped at left edge.,Hasib,Codex visual inspection
+v3_09_truck_068,9,truck,images32/v3_09_truck_068.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_069,9,truck,images32/v3_09_truck_069.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_070,9,truck,images32/v3_09_truck_070.png,yes,no,Truck front cropped at left edge.,Hasib,Codex visual inspection
+v3_09_truck_071,9,truck,images32/v3_09_truck_071.png,yes,no,Pickup ends cropped.,Hasib,Codex visual inspection
+v3_09_truck_072,9,truck,images32/v3_09_truck_072.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_073,9,truck,images32/v3_09_truck_073.png,yes,no,Rear cargo panel dominates; cab not recognizable at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_074,9,truck,images32/v3_09_truck_074.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_075,9,truck,images32/v3_09_truck_075.png,yes,no,Trailer dominates and cab cropped.,Hasib,Codex visual inspection
+v3_09_truck_076,9,truck,images32/v3_09_truck_076.png,yes,no,Pickup rear cropped at right edge.,Hasib,Codex visual inspection
+v3_09_truck_077,9,truck,images32/v3_09_truck_077.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_078,9,truck,images32/v3_09_truck_078.png,yes,no,Rear cargo body dominates; cab not recognizable at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_079,9,truck,images32/v3_09_truck_079.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_080,9,truck,images32/v3_09_truck_080.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_081,9,truck,images32/v3_09_truck_081.png,yes,no,Pickup front cropped at right edge.,Hasib,Codex visual inspection
+v3_09_truck_082,9,truck,images32/v3_09_truck_082.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_083,9,truck,images32/v3_09_truck_083.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_084,9,truck,images32/v3_09_truck_084.png,yes,no,Tractor rear cropped at right edge.,Hasib,Codex visual inspection
+v3_09_truck_085,9,truck,images32/v3_09_truck_085.png,yes,no,Truck cropped at left edge.,Hasib,Codex visual inspection
+v3_09_truck_086,9,truck,images32/v3_09_truck_086.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_087,9,truck,images32/v3_09_truck_087.png,yes,no,Trailer cropped at right edge.,Hasib,Codex visual inspection
+v3_09_truck_088,9,truck,images32/v3_09_truck_088.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_089,9,truck,images32/v3_09_truck_089.png,yes,no,Truck rear cropped at right edge.,Hasib,Codex visual inspection
+v3_09_truck_090,9,truck,images32/v3_09_truck_090.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_091,9,truck,images32/v3_09_truck_091.png,yes,no,Pickup front cropped at right edge.,Hasib,Codex visual inspection
+v3_09_truck_092,9,truck,images32/v3_09_truck_092.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_093,9,truck,images32/v3_09_truck_093.png,yes,no,Distant rear view loses useful truck identity at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_094,9,truck,images32/v3_09_truck_094.png,yes,no,Truck rear cropped at right edge.,Hasib,Codex visual inspection
+v3_09_truck_095,9,truck,images32/v3_09_truck_095.png,yes,no,Rear cargo panel dominates; cab not recognizable at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_096,9,truck,images32/v3_09_truck_096.png,yes,no,Small pickup against dominant building background.,Hasib,Codex visual inspection
+v3_09_truck_097,9,truck,images32/v3_09_truck_097.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_098,9,truck,images32/v3_09_truck_098.png,yes,no,Cargo body dominates; cab cropped at left edge.,Hasib,Codex visual inspection
+v3_09_truck_099,9,truck,images32/v3_09_truck_099.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection

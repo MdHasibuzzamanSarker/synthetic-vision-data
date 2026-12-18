@@ -1,0 +1,4 @@
+training_seed,real_only_accuracy,real_plus_100_synthetic_accuracy,difference_percentage_points
+42,0.487,0.491,0.40000000000000036
+43,0.499,0.471,-2.8000000000000025
+44,0.488,0.472,-1.6000000000000014

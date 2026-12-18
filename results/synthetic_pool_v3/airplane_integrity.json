@@ -1,0 +1,11 @@
+{
+  "class": "airplane",
+  "attempts": 100,
+  "generated": 100,
+  "generator_filtered": 0,
+  "zip_sha256": "fad137b3821ceaa10f35b2e3240261451bc46f628d115b07f9d638567b4209fc",
+  "manifest_sha256": "3e894d449a2db7496cbe0d6fc6877b858a24affa99ec918bc0c01b99c3141223",
+  "zip_crc_pass": true,
+  "all_image_hashes_dimensions_rgb_verified": true,
+  "review_complete": true
+}

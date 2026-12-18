@@ -1,0 +1,11 @@
+{
+  "class": "bird",
+  "attempts": 100,
+  "generated": 100,
+  "generator_filtered": 0,
+  "zip_sha256": "049d1d5c5027580e588b649f4554f802bf16cec49da9ac3c3eda8eec04ae7ef7",
+  "manifest_sha256": "5777374b9aeb3b36afaea811c61c4d8fff5a6998177b54707c7ef82bd36003d7",
+  "zip_crc_pass": true,
+  "all_image_hashes_dimensions_rgb_verified": true,
+  "review_complete": true
+}

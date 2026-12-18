@@ -1,0 +1,11 @@
+{
+  "class": "cat",
+  "attempts": 100,
+  "generated": 100,
+  "generator_filtered": 0,
+  "zip_sha256": "68e9f0cf20ed7cc23af7353ae16aab876bdf02256678dcd3b6941610c7d9c171",
+  "manifest_sha256": "e4788caa9c8792c3d27c0682caef33b386bbe99c5ada55f43970690a449db6df",
+  "zip_crc_pass": true,
+  "all_image_hashes_dimensions_rgb_verified": true,
+  "review_complete": true
+}

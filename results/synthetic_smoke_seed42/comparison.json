@@ -1,0 +1,16 @@
+{
+  "experiment": "balanced_synthetic_smoke_seed42",
+  "real_only_best_validation_accuracy": 0.487,
+  "mixed_best_validation_accuracy": 0.493,
+  "difference_percentage_points": 0.6000000000000005,
+  "initial_weights_match": true,
+  "selection_manifest_sha256": "c5bc427933fc0b5758a117c4f6d76880e6d04795ba9765cb6e8bea729de178a7",
+  "split_sha256": "247d5c65e4d427008038e79862f23f8f183a8f600033b4ddba056abd1ccc5b54",
+  "limitations": [
+    "One training seed and three epochs",
+    "AI review; human partner check pending",
+    "100 synthetic images only",
+    "Equal epochs: 237 versus 240 optimizer updates",
+    "Validation scores only; official test set untouched"
+  ]
+}

@@ -1,0 +1,101 @@
+image_id,class_id,class_name,training_path,class_valid,quality_pass,notes,responsible_reviewer,prepared_by
+v3_02_bird_000,2,bird,images32/v3_02_bird_000.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_001,2,bird,images32/v3_02_bird_001.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_002,2,bird,images32/v3_02_bird_002.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_003,2,bird,images32/v3_02_bird_003.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_004,2,bird,images32/v3_02_bird_004.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_005,2,bird,images32/v3_02_bird_005.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_006,2,bird,images32/v3_02_bird_006.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_007,2,bird,images32/v3_02_bird_007.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_008,2,bird,images32/v3_02_bird_008.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_009,2,bird,images32/v3_02_bird_009.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_010,2,bird,images32/v3_02_bird_010.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_011,2,bird,images32/v3_02_bird_011.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_012,2,bird,images32/v3_02_bird_012.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_013,2,bird,images32/v3_02_bird_013.png,yes,no,Small dark bird against a busy fence; class detail weak at 32 pixels.,Hasib,Codex visual inspection
+v3_02_bird_014,2,bird,images32/v3_02_bird_014.png,yes,no,Small gull low in a wide water scene; outline poorly resolved.,Hasib,Codex visual inspection
+v3_02_bird_015,2,bird,images32/v3_02_bird_015.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_016,2,bird,images32/v3_02_bird_016.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_017,2,bird,images32/v3_02_bird_017.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_018,2,bird,images32/v3_02_bird_018.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_019,2,bird,images32/v3_02_bird_019.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_020,2,bird,images32/v3_02_bird_020.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_021,2,bird,images32/v3_02_bird_021.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_022,2,bird,images32/v3_02_bird_022.png,yes,no,Very small pigeon in wide pavement scene.,Hasib,Codex visual inspection
+v3_02_bird_023,2,bird,images32/v3_02_bird_023.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_024,2,bird,images32/v3_02_bird_024.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_025,2,bird,images32/v3_02_bird_025.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_026,2,bird,images32/v3_02_bird_026.png,yes,no,Small robin against dominant ground background.,Hasib,Codex visual inspection
+v3_02_bird_027,2,bird,images32/v3_02_bird_027.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_028,2,bird,images32/v3_02_bird_028.png,yes,no,Small dark bird on cluttered fence; weak silhouette.,Hasib,Codex visual inspection
+v3_02_bird_029,2,bird,images32/v3_02_bird_029.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_030,2,bird,images32/v3_02_bird_030.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_031,2,bird,images32/v3_02_bird_031.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_032,2,bird,images32/v3_02_bird_032.png,yes,no,Distant low-contrast pigeon; few resolved class details.,Hasib,Codex visual inspection
+v3_02_bird_033,2,bird,images32/v3_02_bird_033.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_034,2,bird,images32/v3_02_bird_034.png,yes,no,Small frontal gull; body/head become a soft white patch.,Hasib,Codex visual inspection
+v3_02_bird_035,2,bird,images32/v3_02_bird_035.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_036,2,bird,images32/v3_02_bird_036.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_037,2,bird,images32/v3_02_bird_037.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_038,2,bird,images32/v3_02_bird_038.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_039,2,bird,images32/v3_02_bird_039.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_040,2,bird,images32/v3_02_bird_040.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_041,2,bird,images32/v3_02_bird_041.png,yes,no,Very small robin in wide grass scene.,Hasib,Codex visual inspection
+v3_02_bird_042,2,bird,images32/v3_02_bird_042.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_043,2,bird,images32/v3_02_bird_043.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_044,2,bird,images32/v3_02_bird_044.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_045,2,bird,images32/v3_02_bird_045.png,yes,no,Bird partly obscured by thick branch; body details weak at training scale.,Hasib,Codex visual inspection
+v3_02_bird_046,2,bird,images32/v3_02_bird_046.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_047,2,bird,images32/v3_02_bird_047.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_048,2,bird,images32/v3_02_bird_048.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_049,2,bird,images32/v3_02_bird_049.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_050,2,bird,images32/v3_02_bird_050.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_051,2,bird,images32/v3_02_bird_051.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_052,2,bird,images32/v3_02_bird_052.png,yes,no,Small pigeon against busy bushes; weak outline.,Hasib,Codex visual inspection
+v3_02_bird_053,2,bird,images32/v3_02_bird_053.png,yes,no,Small dark frontal bird between fence posts.,Hasib,Codex visual inspection
+v3_02_bird_054,2,bird,images32/v3_02_bird_054.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_055,2,bird,images32/v3_02_bird_055.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_056,2,bird,images32/v3_02_bird_056.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_057,2,bird,images32/v3_02_bird_057.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_058,2,bird,images32/v3_02_bird_058.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_059,2,bird,images32/v3_02_bird_059.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_060,2,bird,images32/v3_02_bird_060.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_061,2,bird,images32/v3_02_bird_061.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_062,2,bird,images32/v3_02_bird_062.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_063,2,bird,images32/v3_02_bird_063.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_064,2,bird,images32/v3_02_bird_064.png,yes,no,Small gull in wide water scene; weak class detail.,Hasib,Codex visual inspection
+v3_02_bird_065,2,bird,images32/v3_02_bird_065.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_066,2,bird,images32/v3_02_bird_066.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_067,2,bird,images32/v3_02_bird_067.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_068,2,bird,images32/v3_02_bird_068.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_069,2,bird,images32/v3_02_bird_069.png,yes,no,Head cropped above frame; training copy lacks complete bird outline.,Hasib,Codex visual inspection
+v3_02_bird_070,2,bird,images32/v3_02_bird_070.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_071,2,bird,images32/v3_02_bird_071.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_072,2,bird,images32/v3_02_bird_072.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_073,2,bird,images32/v3_02_bird_073.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_074,2,bird,images32/v3_02_bird_074.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_075,2,bird,images32/v3_02_bird_075.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_076,2,bird,images32/v3_02_bird_076.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_077,2,bird,images32/v3_02_bird_077.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_078,2,bird,images32/v3_02_bird_078.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_079,2,bird,images32/v3_02_bird_079.png,yes,no,Unusual stretched wing/body geometry obscures normal bird structure.,Hasib,Codex visual inspection
+v3_02_bird_080,2,bird,images32/v3_02_bird_080.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_081,2,bird,images32/v3_02_bird_081.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_082,2,bird,images32/v3_02_bird_082.png,yes,no,Small gray pigeon blends into pavement after resizing.,Hasib,Codex visual inspection
+v3_02_bird_083,2,bird,images32/v3_02_bird_083.png,yes,no,Head cropped; mainly dark torso remains in training copy.,Hasib,Codex visual inspection
+v3_02_bird_084,2,bird,images32/v3_02_bird_084.png,yes,no,Small distant gull with competing reflection.,Hasib,Codex visual inspection
+v3_02_bird_085,2,bird,images32/v3_02_bird_085.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_086,2,bird,images32/v3_02_bird_086.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_087,2,bird,images32/v3_02_bird_087.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_088,2,bird,images32/v3_02_bird_088.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_089,2,bird,images32/v3_02_bird_089.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_090,2,bird,images32/v3_02_bird_090.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_091,2,bird,images32/v3_02_bird_091.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_092,2,bird,images32/v3_02_bird_092.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_093,2,bird,images32/v3_02_bird_093.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_094,2,bird,images32/v3_02_bird_094.png,yes,no,Small soft white bird against busy water texture.,Hasib,Codex visual inspection
+v3_02_bird_095,2,bird,images32/v3_02_bird_095.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_096,2,bird,images32/v3_02_bird_096.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_097,2,bird,images32/v3_02_bird_097.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_098,2,bird,images32/v3_02_bird_098.png,yes,no,Tiny dark bird; background dominates and class features are poorly resolved.,Hasib,Codex visual inspection
+v3_02_bird_099,2,bird,images32/v3_02_bird_099.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection

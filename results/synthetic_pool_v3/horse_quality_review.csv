@@ -1,0 +1,101 @@
+image_id,class_id,class_name,training_path,class_valid,quality_pass,notes,responsible_reviewer,prepared_by
+v3_07_horse_000,7,horse,images32/v3_07_horse_000.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_001,7,horse,images32/v3_07_horse_001.png,yes,no,Small dark horse in wide field scene; class detail weak at 32 pixels.,Hasib,Codex visual inspection
+v3_07_horse_002,7,horse,images32/v3_07_horse_002.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_003,7,horse,images32/v3_07_horse_003.png,yes,no,Foreground person competes with horse whose head is partly cropped.,Hasib,Codex visual inspection
+v3_07_horse_004,7,horse,images32/v3_07_horse_004.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_005,7,horse,images32/v3_07_horse_005.png,yes,no,Head cropped outside frame; mainly torso and legs remain.,Hasib,Codex visual inspection
+v3_07_horse_006,7,horse,images32/v3_07_horse_006.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_007,7,horse,images32/v3_07_horse_007.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_008,7,horse,images32/v3_07_horse_008.png,yes,no,Small distant horse against fence and field.,Hasib,Codex visual inspection
+v3_07_horse_009,7,horse,images32/v3_07_horse_009.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_010,7,horse,,no,no,Generator safety-filtered attempt; no candidate image to review.,Hasib,Codex visual inspection
+v3_07_horse_011,7,horse,images32/v3_07_horse_011.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_012,7,horse,images32/v3_07_horse_012.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_013,7,horse,images32/v3_07_horse_013.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_014,7,horse,images32/v3_07_horse_014.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_015,7,horse,images32/v3_07_horse_015.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_016,7,horse,images32/v3_07_horse_016.png,yes,no,Small dark horse against busy vegetation.,Hasib,Codex visual inspection
+v3_07_horse_017,7,horse,images32/v3_07_horse_017.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_018,7,horse,images32/v3_07_horse_018.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_019,7,horse,images32/v3_07_horse_019.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_020,7,horse,images32/v3_07_horse_020.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_021,7,horse,images32/v3_07_horse_021.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_022,7,horse,images32/v3_07_horse_022.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_023,7,horse,images32/v3_07_horse_023.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_024,7,horse,images32/v3_07_horse_024.png,yes,no,Two competing horses against tree background.,Hasib,Codex visual inspection
+v3_07_horse_025,7,horse,images32/v3_07_horse_025.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_026,7,horse,images32/v3_07_horse_026.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_027,7,horse,images32/v3_07_horse_027.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_028,7,horse,images32/v3_07_horse_028.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_029,7,horse,images32/v3_07_horse_029.png,yes,no,Two horses in overlapping composition.,Hasib,Codex visual inspection
+v3_07_horse_030,7,horse,images32/v3_07_horse_030.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_031,7,horse,images32/v3_07_horse_031.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_032,7,horse,images32/v3_07_horse_032.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_033,7,horse,images32/v3_07_horse_033.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_034,7,horse,images32/v3_07_horse_034.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_035,7,horse,images32/v3_07_horse_035.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_036,7,horse,images32/v3_07_horse_036.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_037,7,horse,images32/v3_07_horse_037.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_038,7,horse,images32/v3_07_horse_038.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_039,7,horse,images32/v3_07_horse_039.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_040,7,horse,images32/v3_07_horse_040.png,yes,no,Head cropped outside frame; weak horse-specific identity.,Hasib,Codex visual inspection
+v3_07_horse_041,7,horse,images32/v3_07_horse_041.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_042,7,horse,images32/v3_07_horse_042.png,yes,no,Tiny white horse in wide landscape.,Hasib,Codex visual inspection
+v3_07_horse_043,7,horse,images32/v3_07_horse_043.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_044,7,horse,images32/v3_07_horse_044.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_045,7,horse,images32/v3_07_horse_045.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_046,7,horse,images32/v3_07_horse_046.png,yes,no,Dark horse blends into wide tree/background scene.,Hasib,Codex visual inspection
+v3_07_horse_047,7,horse,images32/v3_07_horse_047.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_048,7,horse,images32/v3_07_horse_048.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_049,7,horse,images32/v3_07_horse_049.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_050,7,horse,images32/v3_07_horse_050.png,yes,no,Head cropped outside right edge.,Hasib,Codex visual inspection
+v3_07_horse_051,7,horse,images32/v3_07_horse_051.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_052,7,horse,images32/v3_07_horse_052.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_053,7,horse,images32/v3_07_horse_053.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_054,7,horse,images32/v3_07_horse_054.png,yes,no,Small pale horse with poorly resolved head/legs.,Hasib,Codex visual inspection
+v3_07_horse_055,7,horse,images32/v3_07_horse_055.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_056,7,horse,images32/v3_07_horse_056.png,yes,no,Dark frontal horse; head and class-specific silhouette poorly resolved.,Hasib,Codex visual inspection
+v3_07_horse_057,7,horse,images32/v3_07_horse_057.png,yes,no,Small white horse against dominant field/tree scene.,Hasib,Codex visual inspection
+v3_07_horse_058,7,horse,images32/v3_07_horse_058.png,yes,no,Extreme head crop plus fence occlusion; incomplete identity cues.,Hasib,Codex visual inspection
+v3_07_horse_059,7,horse,images32/v3_07_horse_059.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_060,7,horse,images32/v3_07_horse_060.png,yes,no,Head cropped above frame; body dominates.,Hasib,Codex visual inspection
+v3_07_horse_061,7,horse,images32/v3_07_horse_061.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_062,7,horse,images32/v3_07_horse_062.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_063,7,horse,images32/v3_07_horse_063.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_064,7,horse,images32/v3_07_horse_064.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_065,7,horse,images32/v3_07_horse_065.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_066,7,horse,images32/v3_07_horse_066.png,yes,no,Dark horse blends into dense background.,Hasib,Codex visual inspection
+v3_07_horse_067,7,horse,images32/v3_07_horse_067.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_068,7,horse,images32/v3_07_horse_068.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_069,7,horse,images32/v3_07_horse_069.png,yes,no,Head cropped outside right edge; mainly torso and legs remain.,Hasib,Codex visual inspection
+v3_07_horse_070,7,horse,images32/v3_07_horse_070.png,yes,no,Small frontal horse; class details weak at 32 pixels.,Hasib,Codex visual inspection
+v3_07_horse_071,7,horse,images32/v3_07_horse_071.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_072,7,horse,images32/v3_07_horse_072.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_073,7,horse,images32/v3_07_horse_073.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_074,7,horse,images32/v3_07_horse_074.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_075,7,horse,images32/v3_07_horse_075.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_076,7,horse,images32/v3_07_horse_076.png,yes,no,Extremely small horse in wide park scene.,Hasib,Codex visual inspection
+v3_07_horse_077,7,horse,images32/v3_07_horse_077.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_078,7,horse,images32/v3_07_horse_078.png,yes,no,Small strongly backlit horse merges with tree/fence background.,Hasib,Codex visual inspection
+v3_07_horse_079,7,horse,images32/v3_07_horse_079.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_080,7,horse,images32/v3_07_horse_080.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_081,7,horse,images32/v3_07_horse_081.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_082,7,horse,images32/v3_07_horse_082.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_083,7,horse,images32/v3_07_horse_083.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_084,7,horse,images32/v3_07_horse_084.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_085,7,horse,images32/v3_07_horse_085.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_086,7,horse,images32/v3_07_horse_086.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_087,7,horse,images32/v3_07_horse_087.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_088,7,horse,images32/v3_07_horse_088.png,yes,no,Head partly outside frame in grazing pose; class detail weak.,Hasib,Codex visual inspection
+v3_07_horse_089,7,horse,images32/v3_07_horse_089.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_090,7,horse,images32/v3_07_horse_090.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_091,7,horse,images32/v3_07_horse_091.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_092,7,horse,images32/v3_07_horse_092.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_093,7,horse,images32/v3_07_horse_093.png,yes,no,Small horse in wide wooded scene.,Hasib,Codex visual inspection
+v3_07_horse_094,7,horse,images32/v3_07_horse_094.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_095,7,horse,images32/v3_07_horse_095.png,yes,no,Small frontal horse; head/body details weak after resizing.,Hasib,Codex visual inspection
+v3_07_horse_096,7,horse,images32/v3_07_horse_096.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_097,7,horse,images32/v3_07_horse_097.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_098,7,horse,images32/v3_07_horse_098.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_099,7,horse,images32/v3_07_horse_099.png,yes,no,Upper head cropped outside frame; training copy emphasizes neck/torso.,Hasib,Codex visual inspection

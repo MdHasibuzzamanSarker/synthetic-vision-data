@@ -1,0 +1,7 @@
+{
+  "source_url": "https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz",
+  "method": "8 parallel byte ranges; strict range/length validation and full MD5 before dataset loading",
+  "archive_md5": "c58f30108f718f92721af3b95e74349a",
+  "bytes": 170498071,
+  "download_seconds": 204.539761639
+}

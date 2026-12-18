@@ -1,0 +1,101 @@
+image_id,class_id,class_name,training_path,class_valid,quality_pass,notes,responsible_reviewer,prepared_by
+v3_04_deer_000,4,deer,images32/v3_04_deer_000.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_001,4,deer,images32/v3_04_deer_001.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_002,4,deer,images32/v3_04_deer_002.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_003,4,deer,images32/v3_04_deer_003.png,yes,no,Tiny deer in wide forest scene.,Hasib,Codex visual inspection
+v3_04_deer_004,4,deer,images32/v3_04_deer_004.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_005,4,deer,images32/v3_04_deer_005.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_006,4,deer,images32/v3_04_deer_006.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_007,4,deer,images32/v3_04_deer_007.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_008,4,deer,images32/v3_04_deer_008.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_009,4,deer,images32/v3_04_deer_009.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_010,4,deer,images32/v3_04_deer_010.png,yes,no,Small dark frontal deer; weak training-scale outline.,Hasib,Codex visual inspection
+v3_04_deer_011,4,deer,images32/v3_04_deer_011.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_012,4,deer,images32/v3_04_deer_012.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_013,4,deer,images32/v3_04_deer_013.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_014,4,deer,images32/v3_04_deer_014.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_015,4,deer,images32/v3_04_deer_015.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_016,4,deer,images32/v3_04_deer_016.png,yes,no,Artificial inset/border and small deer reduce useful subject pixels.,Hasib,Codex visual inspection
+v3_04_deer_017,4,deer,images32/v3_04_deer_017.png,yes,no,Tiny deer at edge of a wide field scene.,Hasib,Codex visual inspection
+v3_04_deer_018,4,deer,images32/v3_04_deer_018.png,yes,no,Small frontal deer against wide forest background.,Hasib,Codex visual inspection
+v3_04_deer_019,4,deer,images32/v3_04_deer_019.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_020,4,deer,images32/v3_04_deer_020.png,yes,no,Head partly cut off near frame edge; identity weak at 32 pixels.,Hasib,Codex visual inspection
+v3_04_deer_021,4,deer,images32/v3_04_deer_021.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_022,4,deer,images32/v3_04_deer_022.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_023,4,deer,images32/v3_04_deer_023.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_024,4,deer,images32/v3_04_deer_024.png,yes,no,Small deer among trees; weak outline after resizing.,Hasib,Codex visual inspection
+v3_04_deer_025,4,deer,images32/v3_04_deer_025.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_026,4,deer,images32/v3_04_deer_026.png,yes,no,Small deer against cluttered forest trunks.,Hasib,Codex visual inspection
+v3_04_deer_027,4,deer,images32/v3_04_deer_027.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_028,4,deer,images32/v3_04_deer_028.png,no,no,"Antelope-like unbranched horn shape and markings; intended deer identity uncertain on original inspection, conservatively excluded.",Hasib,Codex visual inspection
+v3_04_deer_029,4,deer,images32/v3_04_deer_029.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_030,4,deer,images32/v3_04_deer_030.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_031,4,deer,images32/v3_04_deer_031.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_032,4,deer,images32/v3_04_deer_032.png,yes,no,Distant deer; grass/background dominates.,Hasib,Codex visual inspection
+v3_04_deer_033,4,deer,images32/v3_04_deer_033.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_034,4,deer,images32/v3_04_deer_034.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_035,4,deer,images32/v3_04_deer_035.png,yes,no,Head cropped outside the frame; class-specific face/ears absent.,Hasib,Codex visual inspection
+v3_04_deer_036,4,deer,images32/v3_04_deer_036.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_037,4,deer,images32/v3_04_deer_037.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_038,4,deer,images32/v3_04_deer_038.png,yes,no,Small deer against detailed woodland floor.,Hasib,Codex visual inspection
+v3_04_deer_039,4,deer,images32/v3_04_deer_039.png,yes,no,Tiny deer low in a wide forest scene.,Hasib,Codex visual inspection
+v3_04_deer_040,4,deer,images32/v3_04_deer_040.png,yes,no,Small dark deer against busy field background.,Hasib,Codex visual inspection
+v3_04_deer_041,4,deer,images32/v3_04_deer_041.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_042,4,deer,images32/v3_04_deer_042.png,yes,no,Small dark deer; body/head outline weak at training resolution.,Hasib,Codex visual inspection
+v3_04_deer_043,4,deer,images32/v3_04_deer_043.png,yes,no,Deer substantially occluded by a tree trunk.,Hasib,Codex visual inspection
+v3_04_deer_044,4,deer,images32/v3_04_deer_044.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_045,4,deer,images32/v3_04_deer_045.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_046,4,deer,images32/v3_04_deer_046.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_047,4,deer,images32/v3_04_deer_047.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_048,4,deer,images32/v3_04_deer_048.png,yes,no,Grazing pose loses the head and deer-specific outline at 32 pixels.,Hasib,Codex visual inspection
+v3_04_deer_049,4,deer,images32/v3_04_deer_049.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_050,4,deer,images32/v3_04_deer_050.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_051,4,deer,images32/v3_04_deer_051.png,yes,no,Dark distant deer against strongly lit background.,Hasib,Codex visual inspection
+v3_04_deer_052,4,deer,images32/v3_04_deer_052.png,yes,no,Two competing deer with weak individual outlines.,Hasib,Codex visual inspection
+v3_04_deer_053,4,deer,images32/v3_04_deer_053.png,yes,no,Tiny deer in wide forest clearing.,Hasib,Codex visual inspection
+v3_04_deer_054,4,deer,images32/v3_04_deer_054.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_055,4,deer,images32/v3_04_deer_055.png,yes,no,Small deer with poorly resolved head and legs.,Hasib,Codex visual inspection
+v3_04_deer_056,4,deer,images32/v3_04_deer_056.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_057,4,deer,images32/v3_04_deer_057.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_058,4,deer,images32/v3_04_deer_058.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_059,4,deer,images32/v3_04_deer_059.png,yes,no,Two overlapping deer; unclear single subject.,Hasib,Codex visual inspection
+v3_04_deer_060,4,deer,images32/v3_04_deer_060.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_061,4,deer,images32/v3_04_deer_061.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_062,4,deer,images32/v3_04_deer_062.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_063,4,deer,images32/v3_04_deer_063.png,no,no,"Antelope-like horns and body markings; deer label uncertain on original inspection, conservatively excluded.",Hasib,Codex visual inspection
+v3_04_deer_064,4,deer,images32/v3_04_deer_064.png,yes,no,Tiny deer amid wide woodland scene.,Hasib,Codex visual inspection
+v3_04_deer_065,4,deer,,no,no,Generator safety-filtered attempt; no candidate image to review.,Hasib,Codex visual inspection
+v3_04_deer_066,4,deer,images32/v3_04_deer_066.png,yes,no,Tree trunk occludes a substantial part of the animal.,Hasib,Codex visual inspection
+v3_04_deer_067,4,deer,images32/v3_04_deer_067.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_068,4,deer,images32/v3_04_deer_068.png,yes,no,Small spotted deer; head/leg detail weak in training copy.,Hasib,Codex visual inspection
+v3_04_deer_069,4,deer,images32/v3_04_deer_069.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_070,4,deer,images32/v3_04_deer_070.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_071,4,deer,images32/v3_04_deer_071.png,yes,no,Dark deer blends into tree background.,Hasib,Codex visual inspection
+v3_04_deer_072,4,deer,images32/v3_04_deer_072.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_073,4,deer,images32/v3_04_deer_073.png,yes,no,Extremely small deer near bottom edge of wide scene.,Hasib,Codex visual inspection
+v3_04_deer_074,4,deer,images32/v3_04_deer_074.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_075,4,deer,images32/v3_04_deer_075.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_076,4,deer,images32/v3_04_deer_076.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_077,4,deer,images32/v3_04_deer_077.png,yes,no,Small distant deer; class details lost after resizing.,Hasib,Codex visual inspection
+v3_04_deer_078,4,deer,images32/v3_04_deer_078.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_079,4,deer,images32/v3_04_deer_079.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_080,4,deer,images32/v3_04_deer_080.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_081,4,deer,images32/v3_04_deer_081.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_082,4,deer,images32/v3_04_deer_082.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_083,4,deer,images32/v3_04_deer_083.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_084,4,deer,images32/v3_04_deer_084.png,yes,no,Tiny frontal deer among forest trunks.,Hasib,Codex visual inspection
+v3_04_deer_085,4,deer,images32/v3_04_deer_085.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_086,4,deer,images32/v3_04_deer_086.png,yes,no,Strong backlight leaves dark animal with weak identity details.,Hasib,Codex visual inspection
+v3_04_deer_087,4,deer,images32/v3_04_deer_087.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_088,4,deer,images32/v3_04_deer_088.png,yes,no,Upper head cropped; training copy emphasizes torso/legs.,Hasib,Codex visual inspection
+v3_04_deer_089,4,deer,images32/v3_04_deer_089.png,yes,no,Small deer among distracting trunks and foliage.,Hasib,Codex visual inspection
+v3_04_deer_090,4,deer,images32/v3_04_deer_090.png,yes,no,Two competing deer in one frame.,Hasib,Codex visual inspection
+v3_04_deer_091,4,deer,images32/v3_04_deer_091.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_092,4,deer,images32/v3_04_deer_092.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_093,4,deer,images32/v3_04_deer_093.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_094,4,deer,images32/v3_04_deer_094.png,yes,no,Small deer blends into busy woodland background.,Hasib,Codex visual inspection
+v3_04_deer_095,4,deer,images32/v3_04_deer_095.png,yes,no,Very small distant deer; vegetation dominates.,Hasib,Codex visual inspection
+v3_04_deer_096,4,deer,images32/v3_04_deer_096.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_097,4,deer,images32/v3_04_deer_097.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_098,4,deer,images32/v3_04_deer_098.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_099,4,deer,images32/v3_04_deer_099.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection

@@ -1,0 +1,54 @@
+{
+  "experiment": "real_only_baseline_pilot",
+  "dataset": "CIFAR-10",
+  "split_sha256": "247d5c65e4d427008038e79862f23f8f183a8f600033b4ddba056abd1ccc5b54",
+  "split_seed": 42,
+  "training_seed": 42,
+  "train_images": 5000,
+  "validation_images": 1000,
+  "epochs": 3,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "normalization_mean": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "normalization_std": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "model": "Sequential(\n  (0): Conv2d(3, 32, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n  (1): ReLU()\n  (2): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)\n  (3): Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))\n  (4): ReLU()\n  (5): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)\n  (6): Flatten(start_dim=1, end_dim=-1)\n  (7): Linear(in_features=4096, out_features=128, bias=True)\n  (8): ReLU()\n  (9): Linear(in_features=128, out_features=10, bias=True)\n)",
+  "torch_version": "2.14.1+cu130",
+  "torchvision_version": "0.29.1+cu130",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "training_seconds": 6.746199308000087,
+  "best_epoch": 3,
+  "best_validation_accuracy": 0.487,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.9301501384735107,
+      "train_accuracy": 0.3064,
+      "val_loss": 1.7289046020507812,
+      "val_accuracy": 0.387
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.5609563585281372,
+      "train_accuracy": 0.4344,
+      "val_loss": 1.5293845357894897,
+      "val_accuracy": 0.444
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.3871538038253783,
+      "train_accuracy": 0.5082,
+      "val_loss": 1.4546870431900025,
+      "val_accuracy": 0.487
+    }
+  ]
+}

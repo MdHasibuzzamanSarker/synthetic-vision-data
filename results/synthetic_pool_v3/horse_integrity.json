@@ -1,0 +1,11 @@
+{
+  "class": "horse",
+  "attempts": 100,
+  "generated": 99,
+  "generator_filtered": 1,
+  "zip_sha256": "e3d1e6a43e977d22ca45b03c5cc29347cf86d16ba9e4b62b28537fa80763ca25",
+  "manifest_sha256": "2d8b991ee6f35d7fe55e30346c3bfacebe7fc09fedad9b9b0365a4e3a1255293",
+  "zip_crc_pass": true,
+  "all_image_hashes_dimensions_rgb_verified": true,
+  "review_complete": true
+}

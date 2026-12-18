@@ -1,0 +1,21 @@
+{
+  "scope": "airplane only; pool incomplete",
+  "attempts": 100,
+  "generated": 100,
+  "class_valid": 100,
+  "quality_pass": 70,
+  "quality_fail": 30,
+  "zip_sha256": "fad137b3821ceaa10f35b2e3240261451bc46f628d115b07f9d638567b4209fc",
+  "manifest_sha256": "3e894d449a2db7496cbe0d6fc6877b858a24affa99ec918bc0c01b99c3141223",
+  "all_200_image_hashes_and_sizes_verified": true,
+  "review_contact_sheets": [
+    "airplane_01.png",
+    "airplane_02.png",
+    "airplane_03.png",
+    "airplane_04.png",
+    "airplane_05.png"
+  ],
+  "responsible_project_reviewer": "Hasib",
+  "visual_inspection_recorded_by": "Codex",
+  "selected_for_training": false
+}

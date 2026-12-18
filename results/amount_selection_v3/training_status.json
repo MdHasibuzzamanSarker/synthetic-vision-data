@@ -1,0 +1,53 @@
+{
+  "study": "fixed_total_replacement_v3",
+  "status": "complete_export_independently_verified",
+  "last_checked": "2026-12-10T05:23:54.415361+00:00",
+  "blocker": null,
+  "synthetic_counts": [
+    0,
+    100,
+    250,
+    500
+  ],
+  "real_counts": [
+    5000,
+    4900,
+    4750,
+    4500
+  ],
+  "total_images_per_run": 5000,
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 15,
+  "optimizer_updates_per_run": 1185,
+  "expected_runs": 12,
+  "verified_completed_runs": 12,
+  "primary_metric": "final_epoch_real_validation_accuracy",
+  "source_manifest_sha256": "74c6548e7e7d88fcd085ba1fca055e8c44af5212d4dc01652cee65ebe2d1ee5e",
+  "ready_notebook": "data/cifar10_replacement_pool_READY.ipynb",
+  "ready_notebook_sha256": "4843837827856d51b713b34ad4a79a60be7d9bbe4dace34a736d90b08d657691",
+  "results_policy": "Retain all seeds and outcomes; independently verify downloaded results before reporting accuracy. Keep older additive and replacement pilot results separate.",
+  "colab_url": "https://colab.research.google.com/drive/1QdsQcTcdiRGJVxND6P-aCJ0kLmxUUlPe",
+  "execution_colab_url": "https://colab.research.google.com/drive/1aZLP6XZTGObxJak7WZWrvW2jMs0HEiJC",
+  "execution_method": "Training READY notebook uploaded to existing truck-recovery GPU runtime; code cells executed in isolated namespace by a separately added launcher cell. Generation cells were not rerun.",
+  "runtime_observed": {
+    "device": "cuda",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130"
+  },
+  "progress_observation": "All 12 runs complete; downloaded export independently verified. 180 epochs, 24 checkpoints and 24 confusion matrices.",
+  "observed_protocol_sha256": "59c2eda70e7585ccd94101aebedff6ed47db8ea49a73d8312786eaf0b6bd091d",
+  "observed_real_selection_sha256": "0c5d747289a8da24f44eb627b9506d17e3fc912cfe0330e87523a69c745f57cb",
+  "result_archive": "cifar10_replacement_500_20261210_050620.zip",
+  "result_archive_sha256": "ee67ebbc31de75be973eeeb0a0eb5d91e2b32d88ee6c8e34ebec54d0d893f345",
+  "results_directory": "results/replacement_pool_v3",
+  "primary_means_percent": {
+    "0": 55.266666666666666,
+    "100": 54.66666666666667,
+    "250": 55.7,
+    "500": 54.53333333333334
+  }
+}

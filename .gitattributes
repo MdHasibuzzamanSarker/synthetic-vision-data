@@ -1,0 +1,4 @@
+# Preserve audit CSV bytes: their hashes are recorded in frozen manifests.
+results/**/*.csv -text whitespace=cr-at-eol
+# Matplotlib SVG exports contain intentional generated whitespace.
+results/**/*.svg -text -whitespace

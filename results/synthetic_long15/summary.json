@@ -1,0 +1,54 @@
+{
+  "experiment": "balanced_synthetic_long15",
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "selection_manifest_sha256": "12d2aaf7fc64434a4199c4d9b8a482bb0f509260c485695a1b10985a687b8ba7",
+  "previous_selection_sha256": "c5bc427933fc0b5758a117c4f6d76880e6d04795ba9765cb6e8bea729de178a7",
+  "split_sha256": "247d5c65e4d427008038e79862f23f8f183a8f600033b4ddba056abd1ccc5b54",
+  "epochs": 15,
+  "paired_scores": [
+    {
+      "training_seed": 42,
+      "real_only_accuracy": 0.566,
+      "real_plus_100_synthetic_accuracy": 0.56,
+      "difference_percentage_points": -0.5999999999999894
+    },
+    {
+      "training_seed": 43,
+      "real_only_accuracy": 0.571,
+      "real_plus_100_synthetic_accuracy": 0.562,
+      "difference_percentage_points": -0.8999999999999897
+    },
+    {
+      "training_seed": 44,
+      "real_only_accuracy": 0.559,
+      "real_plus_100_synthetic_accuracy": 0.574,
+      "difference_percentage_points": 1.4999999999999902
+    }
+  ],
+  "aggregation": "mean and sample standard deviation across three training seeds",
+  "review_status": "complete",
+  "responsible_project_reviewer": "Hasib",
+  "limitations": [
+    "One fixed synthetic pool",
+    "Three seeds and fifteen epochs only",
+    "Equal epochs: 1185 versus 1200 optimizer updates",
+    "Validation only; official test set untouched",
+    "Amount and selection-strategy comparisons not yet completed"
+  ],
+  "real_only": {
+    "mean_accuracy_percent": 56.53333333333333,
+    "sample_sd_percentage_points": 0.6027713773341649
+  },
+  "real_plus_100_synthetic": {
+    "mean_accuracy_percent": 56.53333333333334,
+    "sample_sd_percentage_points": 0.7571877794400326
+  },
+  "paired_difference": {
+    "mean_percentage_points": 3.700743415417189e-15,
+    "sample_sd_percentage_points": 1.3076696830621906
+  }
+}

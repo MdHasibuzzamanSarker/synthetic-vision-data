@@ -1,0 +1,18 @@
+{
+  "class": "frog",
+  "attempts": 100,
+  "generated": 100,
+  "generator_filtered": 0,
+  "zip_sha256": "3593670eb7777733143a9e1fa70a1427a277a9d6cc396bcf7298457a16723a25",
+  "manifest_sha256": "b6ce13ca7ee3e84201f3e7af8c84ea50342128c6caac58201fb935704cd8a85a",
+  "zip_crc_pass": true,
+  "all_image_hashes_dimensions_rgb_verified": true,
+  "review_complete": true,
+  "class_valid": 100,
+  "quality_pass": 73,
+  "quality_fail_generated": 27,
+  "responsible_project_reviewer": "Hasib",
+  "visual_inspection_recorded_by": "Codex",
+  "contact_sheets_viewed": 5,
+  "selected_for_training": false
+}

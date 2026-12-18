@@ -1,0 +1,731 @@
+{
+  "batch_id": "synthetic_pilot_v2_seed3026",
+  "prompt_version": "v2_close_framing",
+  "model_id": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "base_seed": 3026,
+  "images_per_class": 10,
+  "inference_steps": 25,
+  "guidance_scale": 7.5,
+  "original_size": [
+    512,
+    512
+  ],
+  "training_size": [
+    32,
+    32
+  ],
+  "resize_method": "Pillow LANCZOS",
+  "negative_prompt": "drawing, cartoon, illustration, text, watermark, collage, distorted object, distant subject, wide landscape, tiny object, empty scene, cropped subject, multiple subjects",
+  "gpu": "Tesla T4",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "diffusers": "0.35.1",
+    "transformers": "4.57.1",
+    "accelerate": "1.11.0",
+    "safetensors": "0.8.0",
+    "Pillow": "11.3.0"
+  },
+  "tasks": [
+    {
+      "image_id": "v2_00_airplane_000",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of one passenger airplane, on an airport runway, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3026
+    },
+    {
+      "image_id": "v2_00_airplane_001",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of one small propeller airplane, on an airport apron, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3027
+    },
+    {
+      "image_id": "v2_00_airplane_002",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of one passenger jet, on an airport taxiway, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3028
+    },
+    {
+      "image_id": "v2_00_airplane_003",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of one cargo airplane, on a runway, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3029
+    },
+    {
+      "image_id": "v2_00_airplane_004",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of one small airplane, on a paved airfield, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3030
+    },
+    {
+      "image_id": "v2_00_airplane_005",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of one passenger airplane, on an airport runway, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3031
+    },
+    {
+      "image_id": "v2_00_airplane_006",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of one small propeller airplane, on an airport apron, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3032
+    },
+    {
+      "image_id": "v2_00_airplane_007",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of one passenger jet, on an airport taxiway, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3033
+    },
+    {
+      "image_id": "v2_00_airplane_008",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of one cargo airplane, on a runway, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3034
+    },
+    {
+      "image_id": "v2_00_airplane_009",
+      "class_id": 0,
+      "class_name": "airplane",
+      "prompt": "A natural photograph of one small airplane, on a paved airfield, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3035
+    },
+    {
+      "image_id": "v2_01_automobile_000",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of one sedan car, on a residential street, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3036
+    },
+    {
+      "image_id": "v2_01_automobile_001",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of one hatchback car, in a parking lot, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3037
+    },
+    {
+      "image_id": "v2_01_automobile_002",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of one coupe car, on a country road, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3038
+    },
+    {
+      "image_id": "v2_01_automobile_003",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of one station wagon car, beside a sidewalk, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3039
+    },
+    {
+      "image_id": "v2_01_automobile_004",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of one compact car, on a paved road, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3040
+    },
+    {
+      "image_id": "v2_01_automobile_005",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of one sedan car, on a residential street, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3041
+    },
+    {
+      "image_id": "v2_01_automobile_006",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of one hatchback car, in a parking lot, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3042
+    },
+    {
+      "image_id": "v2_01_automobile_007",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of one coupe car, on a country road, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3043
+    },
+    {
+      "image_id": "v2_01_automobile_008",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of one station wagon car, beside a sidewalk, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3044
+    },
+    {
+      "image_id": "v2_01_automobile_009",
+      "class_id": 1,
+      "class_name": "automobile",
+      "prompt": "A natural photograph of one compact car, on a paved road, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3045
+    },
+    {
+      "image_id": "v2_02_bird_000",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of one sparrow, perched on a branch, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3046
+    },
+    {
+      "image_id": "v2_02_bird_001",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of one robin, standing on grass, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3047
+    },
+    {
+      "image_id": "v2_02_bird_002",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of one pigeon, standing on pavement, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3048
+    },
+    {
+      "image_id": "v2_02_bird_003",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of one blackbird, perched on a fence, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3049
+    },
+    {
+      "image_id": "v2_02_bird_004",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of one seagull, standing near water, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3050
+    },
+    {
+      "image_id": "v2_02_bird_005",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of one sparrow, perched on a branch, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3051
+    },
+    {
+      "image_id": "v2_02_bird_006",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of one robin, standing on grass, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3052
+    },
+    {
+      "image_id": "v2_02_bird_007",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of one pigeon, standing on pavement, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3053
+    },
+    {
+      "image_id": "v2_02_bird_008",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of one blackbird, perched on a fence, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3054
+    },
+    {
+      "image_id": "v2_02_bird_009",
+      "class_id": 2,
+      "class_name": "bird",
+      "prompt": "A natural photograph of one seagull, standing near water, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3055
+    },
+    {
+      "image_id": "v2_03_cat_000",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of one tabby cat, sitting on a sofa, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3056
+    },
+    {
+      "image_id": "v2_03_cat_001",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of one black and white cat, standing in a garden, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3057
+    },
+    {
+      "image_id": "v2_03_cat_002",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of one white cat, sitting near a window, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3058
+    },
+    {
+      "image_id": "v2_03_cat_003",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of one ginger cat, sitting on a doorstep, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3059
+    },
+    {
+      "image_id": "v2_03_cat_004",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of one gray cat, standing on a patio, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3060
+    },
+    {
+      "image_id": "v2_03_cat_005",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of one tabby cat, sitting on a sofa, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3061
+    },
+    {
+      "image_id": "v2_03_cat_006",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of one black and white cat, standing in a garden, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3062
+    },
+    {
+      "image_id": "v2_03_cat_007",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of one white cat, sitting near a window, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3063
+    },
+    {
+      "image_id": "v2_03_cat_008",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of one ginger cat, sitting on a doorstep, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3064
+    },
+    {
+      "image_id": "v2_03_cat_009",
+      "class_id": 3,
+      "class_name": "cat",
+      "prompt": "A natural photograph of one gray cat, standing on a patio, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3065
+    },
+    {
+      "image_id": "v2_04_deer_000",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of one white-tailed deer, standing in a meadow, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3066
+    },
+    {
+      "image_id": "v2_04_deer_001",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of one red deer, standing near trees, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3067
+    },
+    {
+      "image_id": "v2_04_deer_002",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of one roe deer, standing on grass, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3068
+    },
+    {
+      "image_id": "v2_04_deer_003",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of one fallow deer, standing in a clearing, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3069
+    },
+    {
+      "image_id": "v2_04_deer_004",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of one white-tailed deer, beside a woodland path, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3070
+    },
+    {
+      "image_id": "v2_04_deer_005",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of one white-tailed deer, standing in a meadow, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3071
+    },
+    {
+      "image_id": "v2_04_deer_006",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of one red deer, standing near trees, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3072
+    },
+    {
+      "image_id": "v2_04_deer_007",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of one roe deer, standing on grass, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3073
+    },
+    {
+      "image_id": "v2_04_deer_008",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of one fallow deer, standing in a clearing, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3074
+    },
+    {
+      "image_id": "v2_04_deer_009",
+      "class_id": 4,
+      "class_name": "deer",
+      "prompt": "A natural photograph of one white-tailed deer, beside a woodland path, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3075
+    },
+    {
+      "image_id": "v2_05_dog_000",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of one retriever dog, standing in a park, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3076
+    },
+    {
+      "image_id": "v2_05_dog_001",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of one beagle dog, sitting on a porch, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3077
+    },
+    {
+      "image_id": "v2_05_dog_002",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of one shepherd dog, standing on a path, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3078
+    },
+    {
+      "image_id": "v2_05_dog_003",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of one terrier dog, standing in a backyard, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3079
+    },
+    {
+      "image_id": "v2_05_dog_004",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of one labrador dog, sitting on a rug, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3080
+    },
+    {
+      "image_id": "v2_05_dog_005",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of one retriever dog, standing in a park, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3081
+    },
+    {
+      "image_id": "v2_05_dog_006",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of one beagle dog, sitting on a porch, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3082
+    },
+    {
+      "image_id": "v2_05_dog_007",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of one shepherd dog, standing on a path, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3083
+    },
+    {
+      "image_id": "v2_05_dog_008",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of one terrier dog, standing in a backyard, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3084
+    },
+    {
+      "image_id": "v2_05_dog_009",
+      "class_id": 5,
+      "class_name": "dog",
+      "prompt": "A natural photograph of one labrador dog, sitting on a rug, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3085
+    },
+    {
+      "image_id": "v2_06_frog_000",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of one green frog, sitting on a leaf, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3086
+    },
+    {
+      "image_id": "v2_06_frog_001",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of one brown frog, sitting on a rock, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3087
+    },
+    {
+      "image_id": "v2_06_frog_002",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of one tree frog, sitting beside a pond, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3088
+    },
+    {
+      "image_id": "v2_06_frog_003",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of one pond frog, sitting on damp soil, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3089
+    },
+    {
+      "image_id": "v2_06_frog_004",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of one green frog, resting on moss, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3090
+    },
+    {
+      "image_id": "v2_06_frog_005",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of one green frog, sitting on a leaf, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3091
+    },
+    {
+      "image_id": "v2_06_frog_006",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of one brown frog, sitting on a rock, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3092
+    },
+    {
+      "image_id": "v2_06_frog_007",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of one tree frog, sitting beside a pond, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3093
+    },
+    {
+      "image_id": "v2_06_frog_008",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of one pond frog, sitting on damp soil, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3094
+    },
+    {
+      "image_id": "v2_06_frog_009",
+      "class_id": 6,
+      "class_name": "frog",
+      "prompt": "A natural photograph of one green frog, resting on moss, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3095
+    },
+    {
+      "image_id": "v2_07_horse_000",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of one brown horse, standing in a pasture, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3096
+    },
+    {
+      "image_id": "v2_07_horse_001",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of one black horse, standing near a stable, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3097
+    },
+    {
+      "image_id": "v2_07_horse_002",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of one white horse, standing in a field, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3098
+    },
+    {
+      "image_id": "v2_07_horse_003",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of one chestnut horse, standing beside a fence, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3099
+    },
+    {
+      "image_id": "v2_07_horse_004",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of one gray horse, standing on a rural path, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3100
+    },
+    {
+      "image_id": "v2_07_horse_005",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of one brown horse, standing in a pasture, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3101
+    },
+    {
+      "image_id": "v2_07_horse_006",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of one black horse, standing near a stable, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3102
+    },
+    {
+      "image_id": "v2_07_horse_007",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of one white horse, standing in a field, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3103
+    },
+    {
+      "image_id": "v2_07_horse_008",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of one chestnut horse, standing beside a fence, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3104
+    },
+    {
+      "image_id": "v2_07_horse_009",
+      "class_id": 7,
+      "class_name": "horse",
+      "prompt": "A natural photograph of one gray horse, standing on a rural path, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3105
+    },
+    {
+      "image_id": "v2_08_ship_000",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of one cargo ship, on calm sea water, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3106
+    },
+    {
+      "image_id": "v2_08_ship_001",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of one passenger ship, in a harbor, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3107
+    },
+    {
+      "image_id": "v2_08_ship_002",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of one ferry, on open water, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3108
+    },
+    {
+      "image_id": "v2_08_ship_003",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of one sailing ship, on calm water, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3109
+    },
+    {
+      "image_id": "v2_08_ship_004",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of one cargo ship, near a port, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3110
+    },
+    {
+      "image_id": "v2_08_ship_005",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of one cargo ship, on calm sea water, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3111
+    },
+    {
+      "image_id": "v2_08_ship_006",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of one passenger ship, in a harbor, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3112
+    },
+    {
+      "image_id": "v2_08_ship_007",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of one ferry, on open water, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3113
+    },
+    {
+      "image_id": "v2_08_ship_008",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of one sailing ship, on calm water, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3114
+    },
+    {
+      "image_id": "v2_08_ship_009",
+      "class_id": 8,
+      "class_name": "ship",
+      "prompt": "A natural photograph of one cargo ship, near a port, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3115
+    },
+    {
+      "image_id": "v2_09_truck_000",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of one box truck, on a road, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3116
+    },
+    {
+      "image_id": "v2_09_truck_001",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of one pickup truck, parked beside a warehouse, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3117
+    },
+    {
+      "image_id": "v2_09_truck_002",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of one semi truck, on a paved road, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3118
+    },
+    {
+      "image_id": "v2_09_truck_003",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of one delivery truck with a box cargo body, in a loading area, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3119
+    },
+    {
+      "image_id": "v2_09_truck_004",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of one dump truck, on a city street, side view in daylight. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3120
+    },
+    {
+      "image_id": "v2_09_truck_005",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of one box truck, on a road, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3121
+    },
+    {
+      "image_id": "v2_09_truck_006",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of one pickup truck, parked beside a warehouse, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3122
+    },
+    {
+      "image_id": "v2_09_truck_007",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of one semi truck, on a paved road, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3123
+    },
+    {
+      "image_id": "v2_09_truck_008",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of one delivery truck with a box cargo body, in a loading area, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3124
+    },
+    {
+      "image_id": "v2_09_truck_009",
+      "class_id": 9,
+      "class_name": "truck",
+      "prompt": "A natural photograph of one dump truck, on a city street, front three-quarter view in soft overcast light. The subject is large and centered, fills most of the picture, with its entire body or vehicle fully visible inside the frame. Camera at subject level, clear recognizable shape, realistic proportions, simple ordinary background.",
+      "seed": 3125
+    }
+  ]
+}

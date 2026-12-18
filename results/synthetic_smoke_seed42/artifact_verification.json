@@ -1,0 +1,11 @@
+{
+  "downloaded_archive": "~/Downloads/cifar10_synthetic_smoke_seed42.zip",
+  "archive_bytes": 4076014,
+  "archive_sha256": "618ad074692e6a45348be393778397d316b04a416e110446b4669dd123cd0fd8",
+  "zip_crc_verified": true,
+  "split_matches_repository": true,
+  "selection_matches_repository": true,
+  "initial_weights_match": true,
+  "checkpoints_present": true,
+  "checkpoints_independently_loaded_here": false
+}

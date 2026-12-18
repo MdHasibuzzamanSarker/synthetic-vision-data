@@ -1,0 +1,130 @@
+{
+  "audit_kind": "reconstructed_from_nine_original_class_archives_and_separate_truck_recovery",
+  "original_master_audit_recovered": false,
+  "attempts": 1000,
+  "generated": 998,
+  "generator_filtered": 2,
+  "quality_pass": 742,
+  "quality_pass_per_class": {
+    "airplane": 70,
+    "automobile": 86,
+    "bird": 81,
+    "cat": 87,
+    "deer": 63,
+    "dog": 82,
+    "frog": 73,
+    "horse": 74,
+    "ship": 72,
+    "truck": 54
+  },
+  "exact_rgb_pixel_duplicates": 0,
+  "near_duplicates_assessed": false,
+  "all_archive_crcs_and_image_hashes_dimensions_rgb_verified": true,
+  "combined_manifest_sha256": "8029a235f14b998d8e60a80de355d16e5a05ef42d135018b1362e569f7df8342",
+  "combined_review_sha256": "df3f3eb606444e16cb1dd0dcc351ab8d34c0c51a065d7a7b1bcc3f4e23e55d65",
+  "sources": [
+    {
+      "class_name": "airplane",
+      "archive": "synthetic_pool_v3_airplane.zip",
+      "archive_sha256": "fad137b3821ceaa10f35b2e3240261451bc46f628d115b07f9d638567b4209fc",
+      "manifest_sha256": "3e894d449a2db7496cbe0d6fc6877b858a24affa99ec918bc0c01b99c3141223",
+      "config_sha256": "913402e6d1839e3dd43504a6be01b5a1783ed2e75975b4b08f36108de4cb5204",
+      "attempts": 100,
+      "generated": 100,
+      "recovery_execution": false
+    },
+    {
+      "class_name": "automobile",
+      "archive": "synthetic_pool_v3_automobile.zip",
+      "archive_sha256": "6cee9b7ba57a8c3944c5e09368102b9d1ca07f5c6c603d5b374a082566c460d3",
+      "manifest_sha256": "9fb0611d9b954a975d687dc343717a7d7f35ad874f861c45c272f1a5e8ee15b9",
+      "config_sha256": "913402e6d1839e3dd43504a6be01b5a1783ed2e75975b4b08f36108de4cb5204",
+      "attempts": 100,
+      "generated": 100,
+      "recovery_execution": false
+    },
+    {
+      "class_name": "bird",
+      "archive": "synthetic_pool_v3_bird.zip",
+      "archive_sha256": "049d1d5c5027580e588b649f4554f802bf16cec49da9ac3c3eda8eec04ae7ef7",
+      "manifest_sha256": "5777374b9aeb3b36afaea811c61c4d8fff5a6998177b54707c7ef82bd36003d7",
+      "config_sha256": "913402e6d1839e3dd43504a6be01b5a1783ed2e75975b4b08f36108de4cb5204",
+      "attempts": 100,
+      "generated": 100,
+      "recovery_execution": false
+    },
+    {
+      "class_name": "cat",
+      "archive": "synthetic_pool_v3_cat.zip",
+      "archive_sha256": "68e9f0cf20ed7cc23af7353ae16aab876bdf02256678dcd3b6941610c7d9c171",
+      "manifest_sha256": "e4788caa9c8792c3d27c0682caef33b386bbe99c5ada55f43970690a449db6df",
+      "config_sha256": "913402e6d1839e3dd43504a6be01b5a1783ed2e75975b4b08f36108de4cb5204",
+      "attempts": 100,
+      "generated": 100,
+      "recovery_execution": false
+    },
+    {
+      "class_name": "deer",
+      "archive": "synthetic_pool_v3_deer.zip",
+      "archive_sha256": "d3fd10682544fa0d15684440e34363411c6befc3f8368aff0a989f79ec31c5e7",
+      "manifest_sha256": "c5ed7070a8800f49e7f1130ae866aef05c7d93cc70889fb107d9cb06f9235e7a",
+      "config_sha256": "913402e6d1839e3dd43504a6be01b5a1783ed2e75975b4b08f36108de4cb5204",
+      "attempts": 100,
+      "generated": 99,
+      "recovery_execution": false
+    },
+    {
+      "class_name": "dog",
+      "archive": "synthetic_pool_v3_dog.zip",
+      "archive_sha256": "d71be9086cc290c0c1d4f9c223745d16cd67e07005aee07e0e5e0e26ecd92efe",
+      "manifest_sha256": "ab6d0fb6c21032e862d412c22b5156b18739d14736c514dea1b52f25404ec4b2",
+      "config_sha256": "913402e6d1839e3dd43504a6be01b5a1783ed2e75975b4b08f36108de4cb5204",
+      "attempts": 100,
+      "generated": 100,
+      "recovery_execution": false
+    },
+    {
+      "class_name": "frog",
+      "archive": "synthetic_pool_v3_frog.zip",
+      "archive_sha256": "3593670eb7777733143a9e1fa70a1427a277a9d6cc396bcf7298457a16723a25",
+      "manifest_sha256": "b6ce13ca7ee3e84201f3e7af8c84ea50342128c6caac58201fb935704cd8a85a",
+      "config_sha256": "913402e6d1839e3dd43504a6be01b5a1783ed2e75975b4b08f36108de4cb5204",
+      "attempts": 100,
+      "generated": 100,
+      "recovery_execution": false
+    },
+    {
+      "class_name": "horse",
+      "archive": "synthetic_pool_v3_horse.zip",
+      "archive_sha256": "e3d1e6a43e977d22ca45b03c5cc29347cf86d16ba9e4b62b28537fa80763ca25",
+      "manifest_sha256": "2d8b991ee6f35d7fe55e30346c3bfacebe7fc09fedad9b9b0365a4e3a1255293",
+      "config_sha256": "913402e6d1839e3dd43504a6be01b5a1783ed2e75975b4b08f36108de4cb5204",
+      "attempts": 100,
+      "generated": 99,
+      "recovery_execution": false
+    },
+    {
+      "class_name": "ship",
+      "archive": "synthetic_pool_v3_ship.zip",
+      "archive_sha256": "b764dff48fee43535b509c418459dcc85efb0085069e89b4ff36a7f4965529f9",
+      "manifest_sha256": "5c59aac04fdd3af788c1eae8d163fe47fb6caabbb252b6afa2c644dc1eec281f",
+      "config_sha256": "913402e6d1839e3dd43504a6be01b5a1783ed2e75975b4b08f36108de4cb5204",
+      "attempts": 100,
+      "generated": 100,
+      "recovery_execution": false
+    },
+    {
+      "class_name": "truck",
+      "archive": "synthetic_pool_v3_truck.zip",
+      "archive_sha256": "54209d3ce3ee3eb2be96101b6f2e5791f0040e8d79bd1044b63f9f0d63fab66d",
+      "manifest_sha256": "51732eaff06c911b7dca4cb5f959c0dc5dd47a45a19e638d808a0ffae64e6e45",
+      "config_sha256": "2d53debdce17b8b4e59e2a25e279f665cc499d7555fb8eb0ad6c334bc73426fa",
+      "attempts": 100,
+      "generated": 100,
+      "recovery_execution": true
+    }
+  ],
+  "truck_recovery_audit_sha256": "25ff75e015c21b71e57d0c1289b31fe68450344f78beb722250116c7fde276d8",
+  "runtime_difference": "Truck recovery used Pillow 13.0.0; original nine classes used Pillow 11.3.0. Other recorded package versions match. Recovery is not pixel-identical reproduction.",
+  "review_provenance": "Responsible project reviewer Hasib; actual visual inspection and records prepared by Codex."
+}

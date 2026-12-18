@@ -1,0 +1,21 @@
+{
+  "source_zip": "cifar10_replacement_100_20261203_024901.zip",
+  "source_zip_bytes": 24536424,
+  "source_zip_sha256": "89e7dde0a5cacbe3dcabc6ea5e9805c4e77562ba3e96e6ea30500f6002d9c831",
+  "zip_crc_pass": true,
+  "verified_runs": 6,
+  "protocol_sha256": "23578b3027e9694b3bd54f3cd2991de9e5725ab999158b3401e6ed7695be4bf8",
+  "checks": [
+    "frozen source/split/real-selection hashes",
+    "5000 total and 1185 updates for every run",
+    "15 epoch histories and final/best agreement",
+    "1000 validation counts with 100 per class",
+    "confusion-matrix accuracy agrees with metrics",
+    "paired initialization equal within seed and different across seeds",
+    "12 checkpoint payloads present; reloaded in runtime per saved logs; not reloaded locally",
+    "CSV scores and paired differences independently recomputed from metric logs",
+    "all summary means and sample SD independently recomputed",
+    "saved real subsets exactly reproduce selection helper with official CIFAR labels; balance and validation separation verified"
+  ],
+  "checkpoint_local_reload": false
+}

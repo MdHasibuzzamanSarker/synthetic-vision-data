@@ -1,0 +1,52 @@
+{
+  "experiment": "balanced_synthetic_repeat_v2",
+  "training_seeds": [
+    42,
+    43,
+    44
+  ],
+  "selection_manifest_sha256": "12d2aaf7fc64434a4199c4d9b8a482bb0f509260c485695a1b10985a687b8ba7",
+  "previous_selection_sha256": "c5bc427933fc0b5758a117c4f6d76880e6d04795ba9765cb6e8bea729de178a7",
+  "split_sha256": "247d5c65e4d427008038e79862f23f8f183a8f600033b4ddba056abd1ccc5b54",
+  "paired_scores": [
+    {
+      "training_seed": 42,
+      "real_only_accuracy": 0.487,
+      "real_plus_100_synthetic_accuracy": 0.491,
+      "difference_percentage_points": 0.40000000000000036
+    },
+    {
+      "training_seed": 43,
+      "real_only_accuracy": 0.499,
+      "real_plus_100_synthetic_accuracy": 0.471,
+      "difference_percentage_points": -2.8000000000000025
+    },
+    {
+      "training_seed": 44,
+      "real_only_accuracy": 0.488,
+      "real_plus_100_synthetic_accuracy": 0.472,
+      "difference_percentage_points": -1.6000000000000014
+    }
+  ],
+  "aggregation": "mean and sample standard deviation across three training seeds",
+  "review_status": "Prepared by Codex; Hasib personal sign-off pending; exploratory repeated pilot",
+  "limitations": [
+    "One fixed synthetic pool",
+    "Three seeds and three epochs only",
+    "Equal epochs: 237 versus 240 optimizer updates",
+    "Validation only; official test set untouched",
+    "Amount and selection-strategy comparisons not yet completed"
+  ],
+  "real_only": {
+    "mean_accuracy_percent": 49.13333333333333,
+    "sample_sd_percentage_points": 0.6658328118479406
+  },
+  "real_plus_100_synthetic": {
+    "mean_accuracy_percent": 47.8,
+    "sample_sd_percentage_points": 1.1269427669584682
+  },
+  "paired_difference": {
+    "mean_percentage_points": -1.3333333333333346,
+    "sample_sd_percentage_points": 1.6165807537309536
+  }
+}

@@ -1,0 +1,1001 @@
+image_id,class_id,class_name,training_path,class_valid,quality_pass,notes,responsible_reviewer,prepared_by
+v3_00_airplane_000,0,airplane,images32/v3_00_airplane_000.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_001,0,airplane,images32/v3_00_airplane_001.png,yes,no,Busy overlapping aircraft/structure and cropped main subject reduce the aircraft outline at 32 pixels.,Hasib,Codex visual inspection
+v3_00_airplane_002,0,airplane,images32/v3_00_airplane_002.png,yes,no,Small aircraft within an artificial picture border; weak training-scale silhouette.,Hasib,Codex visual inspection
+v3_00_airplane_003,0,airplane,images32/v3_00_airplane_003.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_004,0,airplane,images32/v3_00_airplane_004.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_005,0,airplane,images32/v3_00_airplane_005.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_006,0,airplane,images32/v3_00_airplane_006.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_007,0,airplane,images32/v3_00_airplane_007.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_008,0,airplane,images32/v3_00_airplane_008.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_009,0,airplane,images32/v3_00_airplane_009.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_010,0,airplane,images32/v3_00_airplane_010.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_011,0,airplane,images32/v3_00_airplane_011.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_012,0,airplane,images32/v3_00_airplane_012.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_013,0,airplane,images32/v3_00_airplane_013.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_014,0,airplane,images32/v3_00_airplane_014.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_015,0,airplane,images32/v3_00_airplane_015.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_016,0,airplane,images32/v3_00_airplane_016.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_017,0,airplane,images32/v3_00_airplane_017.png,yes,no,Thin distant aircraft; background dominates at 32 pixels.,Hasib,Codex visual inspection
+v3_00_airplane_018,0,airplane,images32/v3_00_airplane_018.png,yes,no,Distant thin aircraft; little body detail after resizing.,Hasib,Codex visual inspection
+v3_00_airplane_019,0,airplane,images32/v3_00_airplane_019.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_020,0,airplane,images32/v3_00_airplane_020.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_021,0,airplane,images32/v3_00_airplane_021.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_022,0,airplane,images32/v3_00_airplane_022.png,yes,no,Small distant aircraft with weak body detail at 32 pixels.,Hasib,Codex visual inspection
+v3_00_airplane_023,0,airplane,images32/v3_00_airplane_023.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_024,0,airplane,images32/v3_00_airplane_024.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_025,0,airplane,images32/v3_00_airplane_025.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_026,0,airplane,images32/v3_00_airplane_026.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_027,0,airplane,images32/v3_00_airplane_027.png,yes,no,Thin aircraft with soft outline at training resolution.,Hasib,Codex visual inspection
+v3_00_airplane_028,0,airplane,images32/v3_00_airplane_028.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_029,0,airplane,images32/v3_00_airplane_029.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_030,0,airplane,images32/v3_00_airplane_030.png,yes,no,Foreground person competes with a partly cropped aircraft.,Hasib,Codex visual inspection
+v3_00_airplane_031,0,airplane,images32/v3_00_airplane_031.png,yes,no,Small frontal airplane with weak class details.,Hasib,Codex visual inspection
+v3_00_airplane_032,0,airplane,images32/v3_00_airplane_032.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_033,0,airplane,images32/v3_00_airplane_033.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_034,0,airplane,images32/v3_00_airplane_034.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_035,0,airplane,images32/v3_00_airplane_035.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_036,0,airplane,images32/v3_00_airplane_036.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_037,0,airplane,images32/v3_00_airplane_037.png,yes,no,Small aircraft and background clutter; weak training-scale outline.,Hasib,Codex visual inspection
+v3_00_airplane_038,0,airplane,images32/v3_00_airplane_038.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_039,0,airplane,images32/v3_00_airplane_039.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_040,0,airplane,images32/v3_00_airplane_040.png,yes,no,Very small dark aircraft in a wide sunset scene.,Hasib,Codex visual inspection
+v3_00_airplane_041,0,airplane,images32/v3_00_airplane_041.png,yes,no,"Ground vehicle competes with aircraft; cluttered, partly cropped scene.",Hasib,Codex visual inspection
+v3_00_airplane_042,0,airplane,images32/v3_00_airplane_042.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_043,0,airplane,images32/v3_00_airplane_043.png,yes,no,Mostly wing/engine close-up; whole-aircraft identity weak at 32 pixels.,Hasib,Codex visual inspection
+v3_00_airplane_044,0,airplane,images32/v3_00_airplane_044.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_045,0,airplane,images32/v3_00_airplane_045.png,yes,no,Small distant aircraft with low-detail silhouette.,Hasib,Codex visual inspection
+v3_00_airplane_046,0,airplane,images32/v3_00_airplane_046.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_047,0,airplane,images32/v3_00_airplane_047.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_048,0,airplane,images32/v3_00_airplane_048.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_049,0,airplane,images32/v3_00_airplane_049.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_050,0,airplane,images32/v3_00_airplane_050.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_051,0,airplane,images32/v3_00_airplane_051.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_052,0,airplane,images32/v3_00_airplane_052.png,yes,no,Dark head-on silhouette; class details poorly resolved at 32 pixels.,Hasib,Codex visual inspection
+v3_00_airplane_053,0,airplane,images32/v3_00_airplane_053.png,yes,no,Extremely small aircraft in a wide runway scene.,Hasib,Codex visual inspection
+v3_00_airplane_054,0,airplane,images32/v3_00_airplane_054.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_055,0,airplane,images32/v3_00_airplane_055.png,yes,no,Thin distant aircraft with weak outline at 32 pixels.,Hasib,Codex visual inspection
+v3_00_airplane_056,0,airplane,images32/v3_00_airplane_056.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_057,0,airplane,images32/v3_00_airplane_057.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_058,0,airplane,images32/v3_00_airplane_058.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_059,0,airplane,images32/v3_00_airplane_059.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_060,0,airplane,images32/v3_00_airplane_060.png,yes,no,Small frontal aircraft; wide runway foreground dominates.,Hasib,Codex visual inspection
+v3_00_airplane_061,0,airplane,images32/v3_00_airplane_061.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_062,0,airplane,images32/v3_00_airplane_062.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_063,0,airplane,images32/v3_00_airplane_063.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_064,0,airplane,images32/v3_00_airplane_064.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_065,0,airplane,images32/v3_00_airplane_065.png,yes,no,Small thin aircraft against wide dark background.,Hasib,Codex visual inspection
+v3_00_airplane_066,0,airplane,images32/v3_00_airplane_066.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_067,0,airplane,images32/v3_00_airplane_067.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_068,0,airplane,images32/v3_00_airplane_068.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_069,0,airplane,images32/v3_00_airplane_069.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_070,0,airplane,images32/v3_00_airplane_070.png,yes,no,Small frontal aircraft; weak outline at 32 pixels.,Hasib,Codex visual inspection
+v3_00_airplane_071,0,airplane,images32/v3_00_airplane_071.png,yes,no,Small aircraft with low-detail shape.,Hasib,Codex visual inspection
+v3_00_airplane_072,0,airplane,images32/v3_00_airplane_072.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_073,0,airplane,images32/v3_00_airplane_073.png,yes,no,Small head-on aircraft with weak silhouette.,Hasib,Codex visual inspection
+v3_00_airplane_074,0,airplane,images32/v3_00_airplane_074.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_075,0,airplane,images32/v3_00_airplane_075.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_076,0,airplane,images32/v3_00_airplane_076.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_077,0,airplane,images32/v3_00_airplane_077.png,yes,no,Small aircraft against strong backlighting; detail lost at 32 pixels.,Hasib,Codex visual inspection
+v3_00_airplane_078,0,airplane,images32/v3_00_airplane_078.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_079,0,airplane,images32/v3_00_airplane_079.png,yes,no,Tiny distant aircraft; background dominates.,Hasib,Codex visual inspection
+v3_00_airplane_080,0,airplane,images32/v3_00_airplane_080.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_081,0,airplane,images32/v3_00_airplane_081.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_082,0,airplane,images32/v3_00_airplane_082.png,yes,no,Small strongly backlit aircraft; weak training-scale details.,Hasib,Codex visual inspection
+v3_00_airplane_083,0,airplane,images32/v3_00_airplane_083.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_084,0,airplane,images32/v3_00_airplane_084.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_085,0,airplane,images32/v3_00_airplane_085.png,yes,no,Thin low-contrast distant aircraft.,Hasib,Codex visual inspection
+v3_00_airplane_086,0,airplane,images32/v3_00_airplane_086.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_087,0,airplane,images32/v3_00_airplane_087.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_088,0,airplane,images32/v3_00_airplane_088.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_089,0,airplane,images32/v3_00_airplane_089.png,yes,no,Small propeller aircraft with a weak outline after resizing.,Hasib,Codex visual inspection
+v3_00_airplane_090,0,airplane,images32/v3_00_airplane_090.png,yes,no,Two competing aircraft in stacked composition; no single clear subject.,Hasib,Codex visual inspection
+v3_00_airplane_091,0,airplane,images32/v3_00_airplane_091.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_092,0,airplane,images32/v3_00_airplane_092.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_093,0,airplane,images32/v3_00_airplane_093.png,yes,no,Very thin fuselage with poorly resolved wings at training resolution.,Hasib,Codex visual inspection
+v3_00_airplane_094,0,airplane,images32/v3_00_airplane_094.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_095,0,airplane,images32/v3_00_airplane_095.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_096,0,airplane,images32/v3_00_airplane_096.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_00_airplane_097,0,airplane,images32/v3_00_airplane_097.png,yes,no,Severe aircraft crop; mainly tail/wing and bright background remain.,Hasib,Codex visual inspection
+v3_00_airplane_098,0,airplane,images32/v3_00_airplane_098.png,yes,no,Small dark frontal aircraft; weak class details.,Hasib,Codex visual inspection
+v3_00_airplane_099,0,airplane,images32/v3_00_airplane_099.png,yes,yes,Aircraft identity is recognizable in original thumbnail and actual 32-pixel training copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_000,1,automobile,images32/v3_01_automobile_000.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_001,1,automobile,images32/v3_01_automobile_001.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_002,1,automobile,images32/v3_01_automobile_002.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_003,1,automobile,images32/v3_01_automobile_003.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_004,1,automobile,images32/v3_01_automobile_004.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_005,1,automobile,images32/v3_01_automobile_005.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_006,1,automobile,images32/v3_01_automobile_006.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_007,1,automobile,images32/v3_01_automobile_007.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_008,1,automobile,images32/v3_01_automobile_008.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_009,1,automobile,images32/v3_01_automobile_009.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_010,1,automobile,images32/v3_01_automobile_010.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_011,1,automobile,images32/v3_01_automobile_011.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_012,1,automobile,images32/v3_01_automobile_012.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_013,1,automobile,images32/v3_01_automobile_013.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_014,1,automobile,images32/v3_01_automobile_014.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_015,1,automobile,images32/v3_01_automobile_015.png,yes,no,Small car at frame edge; house/background dominates at 32 pixels.,Hasib,Codex visual inspection
+v3_01_automobile_016,1,automobile,images32/v3_01_automobile_016.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_017,1,automobile,images32/v3_01_automobile_017.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_018,1,automobile,images32/v3_01_automobile_018.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_019,1,automobile,images32/v3_01_automobile_019.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_020,1,automobile,images32/v3_01_automobile_020.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_021,1,automobile,images32/v3_01_automobile_021.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_022,1,automobile,images32/v3_01_automobile_022.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_023,1,automobile,images32/v3_01_automobile_023.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_024,1,automobile,images32/v3_01_automobile_024.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_025,1,automobile,images32/v3_01_automobile_025.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_026,1,automobile,images32/v3_01_automobile_026.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_027,1,automobile,images32/v3_01_automobile_027.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_028,1,automobile,images32/v3_01_automobile_028.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_029,1,automobile,images32/v3_01_automobile_029.png,yes,no,Small dark car with weak training-scale detail.,Hasib,Codex visual inspection
+v3_01_automobile_030,1,automobile,images32/v3_01_automobile_030.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_031,1,automobile,images32/v3_01_automobile_031.png,yes,no,Distant car; body details poorly resolved at 32 pixels.,Hasib,Codex visual inspection
+v3_01_automobile_032,1,automobile,images32/v3_01_automobile_032.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_033,1,automobile,images32/v3_01_automobile_033.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_034,1,automobile,images32/v3_01_automobile_034.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_035,1,automobile,images32/v3_01_automobile_035.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_036,1,automobile,images32/v3_01_automobile_036.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_037,1,automobile,images32/v3_01_automobile_037.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_038,1,automobile,images32/v3_01_automobile_038.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_039,1,automobile,images32/v3_01_automobile_039.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_040,1,automobile,images32/v3_01_automobile_040.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_041,1,automobile,images32/v3_01_automobile_041.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_042,1,automobile,images32/v3_01_automobile_042.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_043,1,automobile,images32/v3_01_automobile_043.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_044,1,automobile,images32/v3_01_automobile_044.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_045,1,automobile,images32/v3_01_automobile_045.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_046,1,automobile,images32/v3_01_automobile_046.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_047,1,automobile,images32/v3_01_automobile_047.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_048,1,automobile,images32/v3_01_automobile_048.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_049,1,automobile,images32/v3_01_automobile_049.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_050,1,automobile,images32/v3_01_automobile_050.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_051,1,automobile,images32/v3_01_automobile_051.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_052,1,automobile,images32/v3_01_automobile_052.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_053,1,automobile,images32/v3_01_automobile_053.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_054,1,automobile,images32/v3_01_automobile_054.png,yes,no,Very small car in wide road scene; background dominates.,Hasib,Codex visual inspection
+v3_01_automobile_055,1,automobile,images32/v3_01_automobile_055.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_056,1,automobile,images32/v3_01_automobile_056.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_057,1,automobile,images32/v3_01_automobile_057.png,yes,no,Distant car with weak silhouette after resizing.,Hasib,Codex visual inspection
+v3_01_automobile_058,1,automobile,images32/v3_01_automobile_058.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_059,1,automobile,images32/v3_01_automobile_059.png,yes,no,Small car in wide road scene; class detail lost at training resolution.,Hasib,Codex visual inspection
+v3_01_automobile_060,1,automobile,images32/v3_01_automobile_060.png,yes,no,Small frontal car against dominant house/background.,Hasib,Codex visual inspection
+v3_01_automobile_061,1,automobile,images32/v3_01_automobile_061.png,yes,no,Small rear-view car with poorly resolved silhouette.,Hasib,Codex visual inspection
+v3_01_automobile_062,1,automobile,images32/v3_01_automobile_062.png,yes,no,Small low-contrast car with weak body outline at 32 pixels.,Hasib,Codex visual inspection
+v3_01_automobile_063,1,automobile,images32/v3_01_automobile_063.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_064,1,automobile,images32/v3_01_automobile_064.png,yes,no,Small car in wide scene; limited class detail.,Hasib,Codex visual inspection
+v3_01_automobile_065,1,automobile,images32/v3_01_automobile_065.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_066,1,automobile,images32/v3_01_automobile_066.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_067,1,automobile,images32/v3_01_automobile_067.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_068,1,automobile,images32/v3_01_automobile_068.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_069,1,automobile,images32/v3_01_automobile_069.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_070,1,automobile,images32/v3_01_automobile_070.png,yes,no,Tiny car against large background.,Hasib,Codex visual inspection
+v3_01_automobile_071,1,automobile,images32/v3_01_automobile_071.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_072,1,automobile,images32/v3_01_automobile_072.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_073,1,automobile,images32/v3_01_automobile_073.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_074,1,automobile,images32/v3_01_automobile_074.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_075,1,automobile,images32/v3_01_automobile_075.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_076,1,automobile,images32/v3_01_automobile_076.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_077,1,automobile,images32/v3_01_automobile_077.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_078,1,automobile,images32/v3_01_automobile_078.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_079,1,automobile,images32/v3_01_automobile_079.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_080,1,automobile,images32/v3_01_automobile_080.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_081,1,automobile,images32/v3_01_automobile_081.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_082,1,automobile,images32/v3_01_automobile_082.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_083,1,automobile,images32/v3_01_automobile_083.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_084,1,automobile,images32/v3_01_automobile_084.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_085,1,automobile,images32/v3_01_automobile_085.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_086,1,automobile,images32/v3_01_automobile_086.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_087,1,automobile,images32/v3_01_automobile_087.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_088,1,automobile,images32/v3_01_automobile_088.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_089,1,automobile,images32/v3_01_automobile_089.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_090,1,automobile,images32/v3_01_automobile_090.png,yes,no,Thin small car near edge against busy house background.,Hasib,Codex visual inspection
+v3_01_automobile_091,1,automobile,images32/v3_01_automobile_091.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_092,1,automobile,images32/v3_01_automobile_092.png,yes,no,Small distant rear-view car; road dominates.,Hasib,Codex visual inspection
+v3_01_automobile_093,1,automobile,images32/v3_01_automobile_093.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_094,1,automobile,images32/v3_01_automobile_094.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_095,1,automobile,images32/v3_01_automobile_095.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_096,1,automobile,images32/v3_01_automobile_096.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_097,1,automobile,images32/v3_01_automobile_097.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_01_automobile_098,1,automobile,images32/v3_01_automobile_098.png,yes,no,Portrait-like inset with large black borders; car too small in training copy.,Hasib,Codex visual inspection
+v3_01_automobile_099,1,automobile,images32/v3_01_automobile_099.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_000,2,bird,images32/v3_02_bird_000.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_001,2,bird,images32/v3_02_bird_001.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_002,2,bird,images32/v3_02_bird_002.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_003,2,bird,images32/v3_02_bird_003.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_004,2,bird,images32/v3_02_bird_004.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_005,2,bird,images32/v3_02_bird_005.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_006,2,bird,images32/v3_02_bird_006.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_007,2,bird,images32/v3_02_bird_007.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_008,2,bird,images32/v3_02_bird_008.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_009,2,bird,images32/v3_02_bird_009.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_010,2,bird,images32/v3_02_bird_010.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_011,2,bird,images32/v3_02_bird_011.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_012,2,bird,images32/v3_02_bird_012.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_013,2,bird,images32/v3_02_bird_013.png,yes,no,Small dark bird against a busy fence; class detail weak at 32 pixels.,Hasib,Codex visual inspection
+v3_02_bird_014,2,bird,images32/v3_02_bird_014.png,yes,no,Small gull low in a wide water scene; outline poorly resolved.,Hasib,Codex visual inspection
+v3_02_bird_015,2,bird,images32/v3_02_bird_015.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_016,2,bird,images32/v3_02_bird_016.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_017,2,bird,images32/v3_02_bird_017.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_018,2,bird,images32/v3_02_bird_018.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_019,2,bird,images32/v3_02_bird_019.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_020,2,bird,images32/v3_02_bird_020.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_021,2,bird,images32/v3_02_bird_021.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_022,2,bird,images32/v3_02_bird_022.png,yes,no,Very small pigeon in wide pavement scene.,Hasib,Codex visual inspection
+v3_02_bird_023,2,bird,images32/v3_02_bird_023.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_024,2,bird,images32/v3_02_bird_024.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_025,2,bird,images32/v3_02_bird_025.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_026,2,bird,images32/v3_02_bird_026.png,yes,no,Small robin against dominant ground background.,Hasib,Codex visual inspection
+v3_02_bird_027,2,bird,images32/v3_02_bird_027.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_028,2,bird,images32/v3_02_bird_028.png,yes,no,Small dark bird on cluttered fence; weak silhouette.,Hasib,Codex visual inspection
+v3_02_bird_029,2,bird,images32/v3_02_bird_029.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_030,2,bird,images32/v3_02_bird_030.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_031,2,bird,images32/v3_02_bird_031.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_032,2,bird,images32/v3_02_bird_032.png,yes,no,Distant low-contrast pigeon; few resolved class details.,Hasib,Codex visual inspection
+v3_02_bird_033,2,bird,images32/v3_02_bird_033.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_034,2,bird,images32/v3_02_bird_034.png,yes,no,Small frontal gull; body/head become a soft white patch.,Hasib,Codex visual inspection
+v3_02_bird_035,2,bird,images32/v3_02_bird_035.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_036,2,bird,images32/v3_02_bird_036.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_037,2,bird,images32/v3_02_bird_037.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_038,2,bird,images32/v3_02_bird_038.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_039,2,bird,images32/v3_02_bird_039.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_040,2,bird,images32/v3_02_bird_040.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_041,2,bird,images32/v3_02_bird_041.png,yes,no,Very small robin in wide grass scene.,Hasib,Codex visual inspection
+v3_02_bird_042,2,bird,images32/v3_02_bird_042.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_043,2,bird,images32/v3_02_bird_043.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_044,2,bird,images32/v3_02_bird_044.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_045,2,bird,images32/v3_02_bird_045.png,yes,no,Bird partly obscured by thick branch; body details weak at training scale.,Hasib,Codex visual inspection
+v3_02_bird_046,2,bird,images32/v3_02_bird_046.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_047,2,bird,images32/v3_02_bird_047.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_048,2,bird,images32/v3_02_bird_048.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_049,2,bird,images32/v3_02_bird_049.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_050,2,bird,images32/v3_02_bird_050.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_051,2,bird,images32/v3_02_bird_051.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_052,2,bird,images32/v3_02_bird_052.png,yes,no,Small pigeon against busy bushes; weak outline.,Hasib,Codex visual inspection
+v3_02_bird_053,2,bird,images32/v3_02_bird_053.png,yes,no,Small dark frontal bird between fence posts.,Hasib,Codex visual inspection
+v3_02_bird_054,2,bird,images32/v3_02_bird_054.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_055,2,bird,images32/v3_02_bird_055.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_056,2,bird,images32/v3_02_bird_056.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_057,2,bird,images32/v3_02_bird_057.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_058,2,bird,images32/v3_02_bird_058.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_059,2,bird,images32/v3_02_bird_059.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_060,2,bird,images32/v3_02_bird_060.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_061,2,bird,images32/v3_02_bird_061.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_062,2,bird,images32/v3_02_bird_062.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_063,2,bird,images32/v3_02_bird_063.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_064,2,bird,images32/v3_02_bird_064.png,yes,no,Small gull in wide water scene; weak class detail.,Hasib,Codex visual inspection
+v3_02_bird_065,2,bird,images32/v3_02_bird_065.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_066,2,bird,images32/v3_02_bird_066.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_067,2,bird,images32/v3_02_bird_067.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_068,2,bird,images32/v3_02_bird_068.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_069,2,bird,images32/v3_02_bird_069.png,yes,no,Head cropped above frame; training copy lacks complete bird outline.,Hasib,Codex visual inspection
+v3_02_bird_070,2,bird,images32/v3_02_bird_070.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_071,2,bird,images32/v3_02_bird_071.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_072,2,bird,images32/v3_02_bird_072.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_073,2,bird,images32/v3_02_bird_073.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_074,2,bird,images32/v3_02_bird_074.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_075,2,bird,images32/v3_02_bird_075.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_076,2,bird,images32/v3_02_bird_076.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_077,2,bird,images32/v3_02_bird_077.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_078,2,bird,images32/v3_02_bird_078.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_079,2,bird,images32/v3_02_bird_079.png,yes,no,Unusual stretched wing/body geometry obscures normal bird structure.,Hasib,Codex visual inspection
+v3_02_bird_080,2,bird,images32/v3_02_bird_080.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_081,2,bird,images32/v3_02_bird_081.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_082,2,bird,images32/v3_02_bird_082.png,yes,no,Small gray pigeon blends into pavement after resizing.,Hasib,Codex visual inspection
+v3_02_bird_083,2,bird,images32/v3_02_bird_083.png,yes,no,Head cropped; mainly dark torso remains in training copy.,Hasib,Codex visual inspection
+v3_02_bird_084,2,bird,images32/v3_02_bird_084.png,yes,no,Small distant gull with competing reflection.,Hasib,Codex visual inspection
+v3_02_bird_085,2,bird,images32/v3_02_bird_085.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_086,2,bird,images32/v3_02_bird_086.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_087,2,bird,images32/v3_02_bird_087.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_088,2,bird,images32/v3_02_bird_088.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_089,2,bird,images32/v3_02_bird_089.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_090,2,bird,images32/v3_02_bird_090.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_091,2,bird,images32/v3_02_bird_091.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_092,2,bird,images32/v3_02_bird_092.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_093,2,bird,images32/v3_02_bird_093.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_094,2,bird,images32/v3_02_bird_094.png,yes,no,Small soft white bird against busy water texture.,Hasib,Codex visual inspection
+v3_02_bird_095,2,bird,images32/v3_02_bird_095.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_096,2,bird,images32/v3_02_bird_096.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_097,2,bird,images32/v3_02_bird_097.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_02_bird_098,2,bird,images32/v3_02_bird_098.png,yes,no,Tiny dark bird; background dominates and class features are poorly resolved.,Hasib,Codex visual inspection
+v3_02_bird_099,2,bird,images32/v3_02_bird_099.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_000,3,cat,images32/v3_03_cat_000.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_001,3,cat,images32/v3_03_cat_001.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_002,3,cat,images32/v3_03_cat_002.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_003,3,cat,images32/v3_03_cat_003.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_004,3,cat,images32/v3_03_cat_004.png,yes,no,Head cropped above frame; training copy emphasizes torso rather than cat identity.,Hasib,Codex visual inspection
+v3_03_cat_005,3,cat,images32/v3_03_cat_005.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_006,3,cat,images32/v3_03_cat_006.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_007,3,cat,images32/v3_03_cat_007.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_008,3,cat,images32/v3_03_cat_008.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_009,3,cat,images32/v3_03_cat_009.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_010,3,cat,images32/v3_03_cat_010.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_011,3,cat,images32/v3_03_cat_011.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_012,3,cat,images32/v3_03_cat_012.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_013,3,cat,images32/v3_03_cat_013.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_014,3,cat,images32/v3_03_cat_014.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_015,3,cat,images32/v3_03_cat_015.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_016,3,cat,images32/v3_03_cat_016.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_017,3,cat,images32/v3_03_cat_017.png,yes,no,Very small low-lying cat; window and floor dominate.,Hasib,Codex visual inspection
+v3_03_cat_018,3,cat,images32/v3_03_cat_018.png,yes,no,Head cropped; cat-specific face/ears missing from training copy.,Hasib,Codex visual inspection
+v3_03_cat_019,3,cat,images32/v3_03_cat_019.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_020,3,cat,images32/v3_03_cat_020.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_021,3,cat,images32/v3_03_cat_021.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_022,3,cat,images32/v3_03_cat_022.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_023,3,cat,images32/v3_03_cat_023.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_024,3,cat,images32/v3_03_cat_024.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_025,3,cat,images32/v3_03_cat_025.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_026,3,cat,images32/v3_03_cat_026.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_027,3,cat,images32/v3_03_cat_027.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_028,3,cat,images32/v3_03_cat_028.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_029,3,cat,images32/v3_03_cat_029.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_030,3,cat,images32/v3_03_cat_030.png,yes,no,Face extends outside frame; weak cat identity at 32 pixels.,Hasib,Codex visual inspection
+v3_03_cat_031,3,cat,images32/v3_03_cat_031.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_032,3,cat,images32/v3_03_cat_032.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_033,3,cat,images32/v3_03_cat_033.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_034,3,cat,images32/v3_03_cat_034.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_035,3,cat,images32/v3_03_cat_035.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_036,3,cat,images32/v3_03_cat_036.png,yes,no,Two competing dark cats; no single clear subject.,Hasib,Codex visual inspection
+v3_03_cat_037,3,cat,images32/v3_03_cat_037.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_038,3,cat,images32/v3_03_cat_038.png,yes,no,Tiny cat against dominant doorway background.,Hasib,Codex visual inspection
+v3_03_cat_039,3,cat,images32/v3_03_cat_039.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_040,3,cat,images32/v3_03_cat_040.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_041,3,cat,images32/v3_03_cat_041.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_042,3,cat,images32/v3_03_cat_042.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_043,3,cat,images32/v3_03_cat_043.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_044,3,cat,images32/v3_03_cat_044.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_045,3,cat,images32/v3_03_cat_045.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_046,3,cat,images32/v3_03_cat_046.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_047,3,cat,images32/v3_03_cat_047.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_048,3,cat,images32/v3_03_cat_048.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_049,3,cat,images32/v3_03_cat_049.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_050,3,cat,images32/v3_03_cat_050.png,yes,no,Small low-contrast lying cat; face/body outline poorly resolved.,Hasib,Codex visual inspection
+v3_03_cat_051,3,cat,images32/v3_03_cat_051.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_052,3,cat,images32/v3_03_cat_052.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_053,3,cat,images32/v3_03_cat_053.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_054,3,cat,images32/v3_03_cat_054.png,yes,no,Distant small cat in wide garden scene.,Hasib,Codex visual inspection
+v3_03_cat_055,3,cat,images32/v3_03_cat_055.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_056,3,cat,images32/v3_03_cat_056.png,yes,no,Head-down posture becomes an ambiguous black-and-white blob at 32 pixels.,Hasib,Codex visual inspection
+v3_03_cat_057,3,cat,images32/v3_03_cat_057.png,yes,no,Small cat within a large window scene; class details weak.,Hasib,Codex visual inspection
+v3_03_cat_058,3,cat,images32/v3_03_cat_058.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_059,3,cat,images32/v3_03_cat_059.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_060,3,cat,images32/v3_03_cat_060.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_061,3,cat,images32/v3_03_cat_061.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_062,3,cat,images32/v3_03_cat_062.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_063,3,cat,images32/v3_03_cat_063.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_064,3,cat,images32/v3_03_cat_064.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_065,3,cat,images32/v3_03_cat_065.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_066,3,cat,images32/v3_03_cat_066.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_067,3,cat,images32/v3_03_cat_067.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_068,3,cat,images32/v3_03_cat_068.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_069,3,cat,images32/v3_03_cat_069.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_070,3,cat,images32/v3_03_cat_070.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_071,3,cat,images32/v3_03_cat_071.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_072,3,cat,images32/v3_03_cat_072.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_073,3,cat,images32/v3_03_cat_073.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_074,3,cat,images32/v3_03_cat_074.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_075,3,cat,images32/v3_03_cat_075.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_076,3,cat,images32/v3_03_cat_076.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_077,3,cat,images32/v3_03_cat_077.png,yes,no,Severe head crop; mostly white body and window remain.,Hasib,Codex visual inspection
+v3_03_cat_078,3,cat,images32/v3_03_cat_078.png,yes,no,Small distant cat in wide patio scene.,Hasib,Codex visual inspection
+v3_03_cat_079,3,cat,images32/v3_03_cat_079.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_080,3,cat,images32/v3_03_cat_080.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_081,3,cat,images32/v3_03_cat_081.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_082,3,cat,images32/v3_03_cat_082.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_083,3,cat,images32/v3_03_cat_083.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_084,3,cat,images32/v3_03_cat_084.png,yes,no,Dark elongated body blends into wall; head and feline outline weak at 32 pixels.,Hasib,Codex visual inspection
+v3_03_cat_085,3,cat,images32/v3_03_cat_085.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_086,3,cat,images32/v3_03_cat_086.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_087,3,cat,images32/v3_03_cat_087.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_088,3,cat,images32/v3_03_cat_088.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_089,3,cat,images32/v3_03_cat_089.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_090,3,cat,images32/v3_03_cat_090.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_091,3,cat,images32/v3_03_cat_091.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_092,3,cat,images32/v3_03_cat_092.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_093,3,cat,images32/v3_03_cat_093.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_094,3,cat,images32/v3_03_cat_094.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_095,3,cat,images32/v3_03_cat_095.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_096,3,cat,images32/v3_03_cat_096.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_097,3,cat,images32/v3_03_cat_097.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_098,3,cat,images32/v3_03_cat_098.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_03_cat_099,3,cat,images32/v3_03_cat_099.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_000,4,deer,images32/v3_04_deer_000.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_001,4,deer,images32/v3_04_deer_001.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_002,4,deer,images32/v3_04_deer_002.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_003,4,deer,images32/v3_04_deer_003.png,yes,no,Tiny deer in wide forest scene.,Hasib,Codex visual inspection
+v3_04_deer_004,4,deer,images32/v3_04_deer_004.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_005,4,deer,images32/v3_04_deer_005.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_006,4,deer,images32/v3_04_deer_006.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_007,4,deer,images32/v3_04_deer_007.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_008,4,deer,images32/v3_04_deer_008.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_009,4,deer,images32/v3_04_deer_009.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_010,4,deer,images32/v3_04_deer_010.png,yes,no,Small dark frontal deer; weak training-scale outline.,Hasib,Codex visual inspection
+v3_04_deer_011,4,deer,images32/v3_04_deer_011.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_012,4,deer,images32/v3_04_deer_012.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_013,4,deer,images32/v3_04_deer_013.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_014,4,deer,images32/v3_04_deer_014.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_015,4,deer,images32/v3_04_deer_015.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_016,4,deer,images32/v3_04_deer_016.png,yes,no,Artificial inset/border and small deer reduce useful subject pixels.,Hasib,Codex visual inspection
+v3_04_deer_017,4,deer,images32/v3_04_deer_017.png,yes,no,Tiny deer at edge of a wide field scene.,Hasib,Codex visual inspection
+v3_04_deer_018,4,deer,images32/v3_04_deer_018.png,yes,no,Small frontal deer against wide forest background.,Hasib,Codex visual inspection
+v3_04_deer_019,4,deer,images32/v3_04_deer_019.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_020,4,deer,images32/v3_04_deer_020.png,yes,no,Head partly cut off near frame edge; identity weak at 32 pixels.,Hasib,Codex visual inspection
+v3_04_deer_021,4,deer,images32/v3_04_deer_021.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_022,4,deer,images32/v3_04_deer_022.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_023,4,deer,images32/v3_04_deer_023.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_024,4,deer,images32/v3_04_deer_024.png,yes,no,Small deer among trees; weak outline after resizing.,Hasib,Codex visual inspection
+v3_04_deer_025,4,deer,images32/v3_04_deer_025.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_026,4,deer,images32/v3_04_deer_026.png,yes,no,Small deer against cluttered forest trunks.,Hasib,Codex visual inspection
+v3_04_deer_027,4,deer,images32/v3_04_deer_027.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_028,4,deer,images32/v3_04_deer_028.png,no,no,"Antelope-like unbranched horn shape and markings; intended deer identity uncertain on original inspection, conservatively excluded.",Hasib,Codex visual inspection
+v3_04_deer_029,4,deer,images32/v3_04_deer_029.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_030,4,deer,images32/v3_04_deer_030.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_031,4,deer,images32/v3_04_deer_031.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_032,4,deer,images32/v3_04_deer_032.png,yes,no,Distant deer; grass/background dominates.,Hasib,Codex visual inspection
+v3_04_deer_033,4,deer,images32/v3_04_deer_033.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_034,4,deer,images32/v3_04_deer_034.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_035,4,deer,images32/v3_04_deer_035.png,yes,no,Head cropped outside the frame; class-specific face/ears absent.,Hasib,Codex visual inspection
+v3_04_deer_036,4,deer,images32/v3_04_deer_036.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_037,4,deer,images32/v3_04_deer_037.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_038,4,deer,images32/v3_04_deer_038.png,yes,no,Small deer against detailed woodland floor.,Hasib,Codex visual inspection
+v3_04_deer_039,4,deer,images32/v3_04_deer_039.png,yes,no,Tiny deer low in a wide forest scene.,Hasib,Codex visual inspection
+v3_04_deer_040,4,deer,images32/v3_04_deer_040.png,yes,no,Small dark deer against busy field background.,Hasib,Codex visual inspection
+v3_04_deer_041,4,deer,images32/v3_04_deer_041.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_042,4,deer,images32/v3_04_deer_042.png,yes,no,Small dark deer; body/head outline weak at training resolution.,Hasib,Codex visual inspection
+v3_04_deer_043,4,deer,images32/v3_04_deer_043.png,yes,no,Deer substantially occluded by a tree trunk.,Hasib,Codex visual inspection
+v3_04_deer_044,4,deer,images32/v3_04_deer_044.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_045,4,deer,images32/v3_04_deer_045.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_046,4,deer,images32/v3_04_deer_046.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_047,4,deer,images32/v3_04_deer_047.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_048,4,deer,images32/v3_04_deer_048.png,yes,no,Grazing pose loses the head and deer-specific outline at 32 pixels.,Hasib,Codex visual inspection
+v3_04_deer_049,4,deer,images32/v3_04_deer_049.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_050,4,deer,images32/v3_04_deer_050.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_051,4,deer,images32/v3_04_deer_051.png,yes,no,Dark distant deer against strongly lit background.,Hasib,Codex visual inspection
+v3_04_deer_052,4,deer,images32/v3_04_deer_052.png,yes,no,Two competing deer with weak individual outlines.,Hasib,Codex visual inspection
+v3_04_deer_053,4,deer,images32/v3_04_deer_053.png,yes,no,Tiny deer in wide forest clearing.,Hasib,Codex visual inspection
+v3_04_deer_054,4,deer,images32/v3_04_deer_054.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_055,4,deer,images32/v3_04_deer_055.png,yes,no,Small deer with poorly resolved head and legs.,Hasib,Codex visual inspection
+v3_04_deer_056,4,deer,images32/v3_04_deer_056.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_057,4,deer,images32/v3_04_deer_057.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_058,4,deer,images32/v3_04_deer_058.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_059,4,deer,images32/v3_04_deer_059.png,yes,no,Two overlapping deer; unclear single subject.,Hasib,Codex visual inspection
+v3_04_deer_060,4,deer,images32/v3_04_deer_060.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_061,4,deer,images32/v3_04_deer_061.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_062,4,deer,images32/v3_04_deer_062.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_063,4,deer,images32/v3_04_deer_063.png,no,no,"Antelope-like horns and body markings; deer label uncertain on original inspection, conservatively excluded.",Hasib,Codex visual inspection
+v3_04_deer_064,4,deer,images32/v3_04_deer_064.png,yes,no,Tiny deer amid wide woodland scene.,Hasib,Codex visual inspection
+v3_04_deer_065,4,deer,,no,no,Generator safety-filtered attempt; no candidate image to review.,Hasib,Codex visual inspection
+v3_04_deer_066,4,deer,images32/v3_04_deer_066.png,yes,no,Tree trunk occludes a substantial part of the animal.,Hasib,Codex visual inspection
+v3_04_deer_067,4,deer,images32/v3_04_deer_067.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_068,4,deer,images32/v3_04_deer_068.png,yes,no,Small spotted deer; head/leg detail weak in training copy.,Hasib,Codex visual inspection
+v3_04_deer_069,4,deer,images32/v3_04_deer_069.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_070,4,deer,images32/v3_04_deer_070.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_071,4,deer,images32/v3_04_deer_071.png,yes,no,Dark deer blends into tree background.,Hasib,Codex visual inspection
+v3_04_deer_072,4,deer,images32/v3_04_deer_072.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_073,4,deer,images32/v3_04_deer_073.png,yes,no,Extremely small deer near bottom edge of wide scene.,Hasib,Codex visual inspection
+v3_04_deer_074,4,deer,images32/v3_04_deer_074.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_075,4,deer,images32/v3_04_deer_075.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_076,4,deer,images32/v3_04_deer_076.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_077,4,deer,images32/v3_04_deer_077.png,yes,no,Small distant deer; class details lost after resizing.,Hasib,Codex visual inspection
+v3_04_deer_078,4,deer,images32/v3_04_deer_078.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_079,4,deer,images32/v3_04_deer_079.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_080,4,deer,images32/v3_04_deer_080.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_081,4,deer,images32/v3_04_deer_081.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_082,4,deer,images32/v3_04_deer_082.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_083,4,deer,images32/v3_04_deer_083.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_084,4,deer,images32/v3_04_deer_084.png,yes,no,Tiny frontal deer among forest trunks.,Hasib,Codex visual inspection
+v3_04_deer_085,4,deer,images32/v3_04_deer_085.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_086,4,deer,images32/v3_04_deer_086.png,yes,no,Strong backlight leaves dark animal with weak identity details.,Hasib,Codex visual inspection
+v3_04_deer_087,4,deer,images32/v3_04_deer_087.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_088,4,deer,images32/v3_04_deer_088.png,yes,no,Upper head cropped; training copy emphasizes torso/legs.,Hasib,Codex visual inspection
+v3_04_deer_089,4,deer,images32/v3_04_deer_089.png,yes,no,Small deer among distracting trunks and foliage.,Hasib,Codex visual inspection
+v3_04_deer_090,4,deer,images32/v3_04_deer_090.png,yes,no,Two competing deer in one frame.,Hasib,Codex visual inspection
+v3_04_deer_091,4,deer,images32/v3_04_deer_091.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_092,4,deer,images32/v3_04_deer_092.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_093,4,deer,images32/v3_04_deer_093.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_094,4,deer,images32/v3_04_deer_094.png,yes,no,Small deer blends into busy woodland background.,Hasib,Codex visual inspection
+v3_04_deer_095,4,deer,images32/v3_04_deer_095.png,yes,no,Very small distant deer; vegetation dominates.,Hasib,Codex visual inspection
+v3_04_deer_096,4,deer,images32/v3_04_deer_096.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_097,4,deer,images32/v3_04_deer_097.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_098,4,deer,images32/v3_04_deer_098.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_04_deer_099,4,deer,images32/v3_04_deer_099.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_000,5,dog,images32/v3_05_dog_000.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_001,5,dog,images32/v3_05_dog_001.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_002,5,dog,images32/v3_05_dog_002.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_003,5,dog,images32/v3_05_dog_003.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_004,5,dog,images32/v3_05_dog_004.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_005,5,dog,images32/v3_05_dog_005.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_006,5,dog,images32/v3_05_dog_006.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_007,5,dog,images32/v3_05_dog_007.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_008,5,dog,images32/v3_05_dog_008.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_009,5,dog,images32/v3_05_dog_009.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_010,5,dog,images32/v3_05_dog_010.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_011,5,dog,images32/v3_05_dog_011.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_012,5,dog,images32/v3_05_dog_012.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_013,5,dog,images32/v3_05_dog_013.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_014,5,dog,images32/v3_05_dog_014.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_015,5,dog,images32/v3_05_dog_015.png,yes,no,Small dog in wide park scene; head and body details weak at 32 pixels.,Hasib,Codex visual inspection
+v3_05_dog_016,5,dog,images32/v3_05_dog_016.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_017,5,dog,images32/v3_05_dog_017.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_018,5,dog,images32/v3_05_dog_018.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_019,5,dog,images32/v3_05_dog_019.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_020,5,dog,images32/v3_05_dog_020.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_021,5,dog,images32/v3_05_dog_021.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_022,5,dog,images32/v3_05_dog_022.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_023,5,dog,images32/v3_05_dog_023.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_024,5,dog,images32/v3_05_dog_024.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_025,5,dog,images32/v3_05_dog_025.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_026,5,dog,images32/v3_05_dog_026.png,yes,no,Small frontal dog against dominant steps; weak identity after resizing.,Hasib,Codex visual inspection
+v3_05_dog_027,5,dog,images32/v3_05_dog_027.png,yes,no,Small dog in wide busy garden scene.,Hasib,Codex visual inspection
+v3_05_dog_028,5,dog,images32/v3_05_dog_028.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_029,5,dog,images32/v3_05_dog_029.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_030,5,dog,images32/v3_05_dog_030.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_031,5,dog,images32/v3_05_dog_031.png,yes,no,Small side-view dog against a large house/background.,Hasib,Codex visual inspection
+v3_05_dog_032,5,dog,images32/v3_05_dog_032.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_033,5,dog,images32/v3_05_dog_033.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_034,5,dog,images32/v3_05_dog_034.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_035,5,dog,images32/v3_05_dog_035.png,yes,no,Small dark dog blends into field scene.,Hasib,Codex visual inspection
+v3_05_dog_036,5,dog,images32/v3_05_dog_036.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_037,5,dog,images32/v3_05_dog_037.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_038,5,dog,images32/v3_05_dog_038.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_039,5,dog,images32/v3_05_dog_039.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_040,5,dog,images32/v3_05_dog_040.png,yes,no,Small dog against detailed park vegetation.,Hasib,Codex visual inspection
+v3_05_dog_041,5,dog,images32/v3_05_dog_041.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_042,5,dog,images32/v3_05_dog_042.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_043,5,dog,images32/v3_05_dog_043.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_044,5,dog,images32/v3_05_dog_044.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_045,5,dog,images32/v3_05_dog_045.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_046,5,dog,images32/v3_05_dog_046.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_047,5,dog,images32/v3_05_dog_047.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_048,5,dog,images32/v3_05_dog_048.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_049,5,dog,images32/v3_05_dog_049.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_050,5,dog,images32/v3_05_dog_050.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_051,5,dog,images32/v3_05_dog_051.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_052,5,dog,images32/v3_05_dog_052.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_053,5,dog,images32/v3_05_dog_053.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_054,5,dog,images32/v3_05_dog_054.png,yes,no,Head cropped above frame; training copy mainly torso and legs.,Hasib,Codex visual inspection
+v3_05_dog_055,5,dog,images32/v3_05_dog_055.png,yes,no,Small partly cropped dog in wide lawn scene.,Hasib,Codex visual inspection
+v3_05_dog_056,5,dog,images32/v3_05_dog_056.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_057,5,dog,images32/v3_05_dog_057.png,yes,no,Small rear/side-view dog with poorly resolved class details.,Hasib,Codex visual inspection
+v3_05_dog_058,5,dog,images32/v3_05_dog_058.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_059,5,dog,images32/v3_05_dog_059.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_060,5,dog,images32/v3_05_dog_060.png,yes,no,Small dark dog against backlit grass and trees.,Hasib,Codex visual inspection
+v3_05_dog_061,5,dog,images32/v3_05_dog_061.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_062,5,dog,images32/v3_05_dog_062.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_063,5,dog,images32/v3_05_dog_063.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_064,5,dog,images32/v3_05_dog_064.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_065,5,dog,images32/v3_05_dog_065.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_066,5,dog,images32/v3_05_dog_066.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_067,5,dog,images32/v3_05_dog_067.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_068,5,dog,images32/v3_05_dog_068.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_069,5,dog,images32/v3_05_dog_069.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_070,5,dog,images32/v3_05_dog_070.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_071,5,dog,images32/v3_05_dog_071.png,yes,no,Small frontal dog against busy steps; weak outline.,Hasib,Codex visual inspection
+v3_05_dog_072,5,dog,images32/v3_05_dog_072.png,yes,no,Rear-view dog with weak head and body detail at 32 pixels.,Hasib,Codex visual inspection
+v3_05_dog_073,5,dog,images32/v3_05_dog_073.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_074,5,dog,images32/v3_05_dog_074.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_075,5,dog,images32/v3_05_dog_075.png,yes,no,Small dog in wide forest/park scene.,Hasib,Codex visual inspection
+v3_05_dog_076,5,dog,images32/v3_05_dog_076.png,yes,no,Small dog against dominant house background.,Hasib,Codex visual inspection
+v3_05_dog_077,5,dog,images32/v3_05_dog_077.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_078,5,dog,images32/v3_05_dog_078.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_079,5,dog,images32/v3_05_dog_079.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_080,5,dog,images32/v3_05_dog_080.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_081,5,dog,images32/v3_05_dog_081.png,yes,no,Two competing dogs with overlapping composition.,Hasib,Codex visual inspection
+v3_05_dog_082,5,dog,images32/v3_05_dog_082.png,yes,no,Small low-lying dog; park background dominates.,Hasib,Codex visual inspection
+v3_05_dog_083,5,dog,images32/v3_05_dog_083.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_084,5,dog,images32/v3_05_dog_084.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_085,5,dog,images32/v3_05_dog_085.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_086,5,dog,images32/v3_05_dog_086.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_087,5,dog,images32/v3_05_dog_087.png,yes,no,Small dark frontal dog in wide park scene.,Hasib,Codex visual inspection
+v3_05_dog_088,5,dog,images32/v3_05_dog_088.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_089,5,dog,images32/v3_05_dog_089.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_090,5,dog,images32/v3_05_dog_090.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_091,5,dog,images32/v3_05_dog_091.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_092,5,dog,images32/v3_05_dog_092.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_093,5,dog,images32/v3_05_dog_093.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_094,5,dog,images32/v3_05_dog_094.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_095,5,dog,images32/v3_05_dog_095.png,yes,no,Very small dog in wide woodland scene.,Hasib,Codex visual inspection
+v3_05_dog_096,5,dog,images32/v3_05_dog_096.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_097,5,dog,images32/v3_05_dog_097.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_098,5,dog,images32/v3_05_dog_098.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_05_dog_099,5,dog,images32/v3_05_dog_099.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_000,6,frog,images32/v3_06_frog_000.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_001,6,frog,images32/v3_06_frog_001.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_002,6,frog,images32/v3_06_frog_002.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_003,6,frog,images32/v3_06_frog_003.png,yes,no,Small frog on busy soil; weak outline at training scale.,Hasib,Codex visual inspection
+v3_06_frog_004,6,frog,images32/v3_06_frog_004.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_005,6,frog,images32/v3_06_frog_005.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_006,6,frog,images32/v3_06_frog_006.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_007,6,frog,images32/v3_06_frog_007.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_008,6,frog,images32/v3_06_frog_008.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_009,6,frog,images32/v3_06_frog_009.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_010,6,frog,images32/v3_06_frog_010.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_011,6,frog,images32/v3_06_frog_011.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_012,6,frog,images32/v3_06_frog_012.png,yes,no,Head cropped out; mainly elongated torso and legs remain.,Hasib,Codex visual inspection
+v3_06_frog_013,6,frog,images32/v3_06_frog_013.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_014,6,frog,images32/v3_06_frog_014.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_015,6,frog,images32/v3_06_frog_015.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_016,6,frog,images32/v3_06_frog_016.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_017,6,frog,images32/v3_06_frog_017.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_018,6,frog,images32/v3_06_frog_018.png,yes,no,Small camouflaged frog among branches and soil.,Hasib,Codex visual inspection
+v3_06_frog_019,6,frog,images32/v3_06_frog_019.png,yes,no,Small flat frog against dense moss; class details weak.,Hasib,Codex visual inspection
+v3_06_frog_020,6,frog,images32/v3_06_frog_020.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_021,6,frog,images32/v3_06_frog_021.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_022,6,frog,images32/v3_06_frog_022.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_023,6,frog,images32/v3_06_frog_023.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_024,6,frog,images32/v3_06_frog_024.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_025,6,frog,images32/v3_06_frog_025.png,yes,no,Small frog on dominant leaf background.,Hasib,Codex visual inspection
+v3_06_frog_026,6,frog,images32/v3_06_frog_026.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_027,6,frog,images32/v3_06_frog_027.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_028,6,frog,images32/v3_06_frog_028.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_029,6,frog,images32/v3_06_frog_029.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_030,6,frog,images32/v3_06_frog_030.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_031,6,frog,images32/v3_06_frog_031.png,yes,no,Small frog with poorly resolved body and limbs.,Hasib,Codex visual inspection
+v3_06_frog_032,6,frog,images32/v3_06_frog_032.png,yes,no,Unusual stretched upright posture; frog silhouette unclear at 32 pixels.,Hasib,Codex visual inspection
+v3_06_frog_033,6,frog,images32/v3_06_frog_033.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_034,6,frog,images32/v3_06_frog_034.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_035,6,frog,images32/v3_06_frog_035.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_036,6,frog,images32/v3_06_frog_036.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_037,6,frog,images32/v3_06_frog_037.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_038,6,frog,images32/v3_06_frog_038.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_039,6,frog,images32/v3_06_frog_039.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_040,6,frog,images32/v3_06_frog_040.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_041,6,frog,images32/v3_06_frog_041.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_042,6,frog,images32/v3_06_frog_042.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_043,6,frog,images32/v3_06_frog_043.png,yes,no,Small narrow frog on textured rock; shape poorly resolved.,Hasib,Codex visual inspection
+v3_06_frog_044,6,frog,images32/v3_06_frog_044.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_045,6,frog,images32/v3_06_frog_045.png,yes,no,Cropped low-contrast frog merges with leaves at training scale.,Hasib,Codex visual inspection
+v3_06_frog_046,6,frog,images32/v3_06_frog_046.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_047,6,frog,images32/v3_06_frog_047.png,yes,no,Clinging posture and thin body lose frog-specific shape at 32 pixels.,Hasib,Codex visual inspection
+v3_06_frog_048,6,frog,images32/v3_06_frog_048.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_049,6,frog,images32/v3_06_frog_049.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_050,6,frog,images32/v3_06_frog_050.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_051,6,frog,images32/v3_06_frog_051.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_052,6,frog,images32/v3_06_frog_052.png,yes,no,Frog blends into trunk; limbs and body poorly resolved.,Hasib,Codex visual inspection
+v3_06_frog_053,6,frog,images32/v3_06_frog_053.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_054,6,frog,images32/v3_06_frog_054.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_055,6,frog,images32/v3_06_frog_055.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_056,6,frog,images32/v3_06_frog_056.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_057,6,frog,images32/v3_06_frog_057.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_058,6,frog,images32/v3_06_frog_058.png,yes,no,Small dark frog and reflection blend with water/rock.,Hasib,Codex visual inspection
+v3_06_frog_059,6,frog,images32/v3_06_frog_059.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_060,6,frog,images32/v3_06_frog_060.png,yes,no,Extreme low-profile close-up blends into leaf; frog outline weak.,Hasib,Codex visual inspection
+v3_06_frog_061,6,frog,images32/v3_06_frog_061.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_062,6,frog,images32/v3_06_frog_062.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_063,6,frog,images32/v3_06_frog_063.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_064,6,frog,images32/v3_06_frog_064.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_065,6,frog,images32/v3_06_frog_065.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_066,6,frog,images32/v3_06_frog_066.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_067,6,frog,images32/v3_06_frog_067.png,yes,no,Small dark frog among leaves; class identity poorly resolved.,Hasib,Codex visual inspection
+v3_06_frog_068,6,frog,images32/v3_06_frog_068.png,yes,no,Small narrow frog in cluttered scene; limbs/body shape weak.,Hasib,Codex visual inspection
+v3_06_frog_069,6,frog,images32/v3_06_frog_069.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_070,6,frog,images32/v3_06_frog_070.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_071,6,frog,images32/v3_06_frog_071.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_072,6,frog,images32/v3_06_frog_072.png,yes,no,Tiny frog on branch; background dominates.,Hasib,Codex visual inspection
+v3_06_frog_073,6,frog,images32/v3_06_frog_073.png,yes,no,Small camouflaged frog with competing reflection.,Hasib,Codex visual inspection
+v3_06_frog_074,6,frog,images32/v3_06_frog_074.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_075,6,frog,images32/v3_06_frog_075.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_076,6,frog,images32/v3_06_frog_076.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_077,6,frog,images32/v3_06_frog_077.png,yes,no,Thin dark-green frog silhouette poorly resolved at 32 pixels.,Hasib,Codex visual inspection
+v3_06_frog_078,6,frog,images32/v3_06_frog_078.png,yes,no,Small frog in wide water scene.,Hasib,Codex visual inspection
+v3_06_frog_079,6,frog,images32/v3_06_frog_079.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_080,6,frog,images32/v3_06_frog_080.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_081,6,frog,images32/v3_06_frog_081.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_082,6,frog,images32/v3_06_frog_082.png,yes,no,Small frontal frog; little body detail in training copy.,Hasib,Codex visual inspection
+v3_06_frog_083,6,frog,images32/v3_06_frog_083.png,yes,no,Small frog blends into busy soil.,Hasib,Codex visual inspection
+v3_06_frog_084,6,frog,images32/v3_06_frog_084.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_085,6,frog,images32/v3_06_frog_085.png,yes,no,Severe left-edge crop; incomplete frog outline.,Hasib,Codex visual inspection
+v3_06_frog_086,6,frog,images32/v3_06_frog_086.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_087,6,frog,images32/v3_06_frog_087.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_088,6,frog,images32/v3_06_frog_088.png,yes,no,Head extends outside right frame edge; mostly torso remains.,Hasib,Codex visual inspection
+v3_06_frog_089,6,frog,images32/v3_06_frog_089.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_090,6,frog,images32/v3_06_frog_090.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_091,6,frog,images32/v3_06_frog_091.png,yes,no,Head cropped outside frame; frog identity weak at 32 pixels.,Hasib,Codex visual inspection
+v3_06_frog_092,6,frog,images32/v3_06_frog_092.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_093,6,frog,images32/v3_06_frog_093.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_094,6,frog,images32/v3_06_frog_094.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_095,6,frog,images32/v3_06_frog_095.png,yes,no,Overlapping or duplicated frog-like heads; ambiguous single-subject anatomy.,Hasib,Codex visual inspection
+v3_06_frog_096,6,frog,images32/v3_06_frog_096.png,yes,no,Unusual stretched limb/body geometry obscures normal frog structure.,Hasib,Codex visual inspection
+v3_06_frog_097,6,frog,images32/v3_06_frog_097.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_098,6,frog,images32/v3_06_frog_098.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_06_frog_099,6,frog,images32/v3_06_frog_099.png,yes,no,Flat low-contrast frog merges with surrounding green texture.,Hasib,Codex visual inspection
+v3_07_horse_000,7,horse,images32/v3_07_horse_000.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_001,7,horse,images32/v3_07_horse_001.png,yes,no,Small dark horse in wide field scene; class detail weak at 32 pixels.,Hasib,Codex visual inspection
+v3_07_horse_002,7,horse,images32/v3_07_horse_002.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_003,7,horse,images32/v3_07_horse_003.png,yes,no,Foreground person competes with horse whose head is partly cropped.,Hasib,Codex visual inspection
+v3_07_horse_004,7,horse,images32/v3_07_horse_004.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_005,7,horse,images32/v3_07_horse_005.png,yes,no,Head cropped outside frame; mainly torso and legs remain.,Hasib,Codex visual inspection
+v3_07_horse_006,7,horse,images32/v3_07_horse_006.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_007,7,horse,images32/v3_07_horse_007.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_008,7,horse,images32/v3_07_horse_008.png,yes,no,Small distant horse against fence and field.,Hasib,Codex visual inspection
+v3_07_horse_009,7,horse,images32/v3_07_horse_009.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_010,7,horse,,no,no,Generator safety-filtered attempt; no candidate image to review.,Hasib,Codex visual inspection
+v3_07_horse_011,7,horse,images32/v3_07_horse_011.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_012,7,horse,images32/v3_07_horse_012.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_013,7,horse,images32/v3_07_horse_013.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_014,7,horse,images32/v3_07_horse_014.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_015,7,horse,images32/v3_07_horse_015.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_016,7,horse,images32/v3_07_horse_016.png,yes,no,Small dark horse against busy vegetation.,Hasib,Codex visual inspection
+v3_07_horse_017,7,horse,images32/v3_07_horse_017.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_018,7,horse,images32/v3_07_horse_018.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_019,7,horse,images32/v3_07_horse_019.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_020,7,horse,images32/v3_07_horse_020.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_021,7,horse,images32/v3_07_horse_021.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_022,7,horse,images32/v3_07_horse_022.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_023,7,horse,images32/v3_07_horse_023.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_024,7,horse,images32/v3_07_horse_024.png,yes,no,Two competing horses against tree background.,Hasib,Codex visual inspection
+v3_07_horse_025,7,horse,images32/v3_07_horse_025.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_026,7,horse,images32/v3_07_horse_026.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_027,7,horse,images32/v3_07_horse_027.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_028,7,horse,images32/v3_07_horse_028.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_029,7,horse,images32/v3_07_horse_029.png,yes,no,Two horses in overlapping composition.,Hasib,Codex visual inspection
+v3_07_horse_030,7,horse,images32/v3_07_horse_030.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_031,7,horse,images32/v3_07_horse_031.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_032,7,horse,images32/v3_07_horse_032.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_033,7,horse,images32/v3_07_horse_033.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_034,7,horse,images32/v3_07_horse_034.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_035,7,horse,images32/v3_07_horse_035.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_036,7,horse,images32/v3_07_horse_036.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_037,7,horse,images32/v3_07_horse_037.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_038,7,horse,images32/v3_07_horse_038.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_039,7,horse,images32/v3_07_horse_039.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_040,7,horse,images32/v3_07_horse_040.png,yes,no,Head cropped outside frame; weak horse-specific identity.,Hasib,Codex visual inspection
+v3_07_horse_041,7,horse,images32/v3_07_horse_041.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_042,7,horse,images32/v3_07_horse_042.png,yes,no,Tiny white horse in wide landscape.,Hasib,Codex visual inspection
+v3_07_horse_043,7,horse,images32/v3_07_horse_043.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_044,7,horse,images32/v3_07_horse_044.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_045,7,horse,images32/v3_07_horse_045.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_046,7,horse,images32/v3_07_horse_046.png,yes,no,Dark horse blends into wide tree/background scene.,Hasib,Codex visual inspection
+v3_07_horse_047,7,horse,images32/v3_07_horse_047.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_048,7,horse,images32/v3_07_horse_048.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_049,7,horse,images32/v3_07_horse_049.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_050,7,horse,images32/v3_07_horse_050.png,yes,no,Head cropped outside right edge.,Hasib,Codex visual inspection
+v3_07_horse_051,7,horse,images32/v3_07_horse_051.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_052,7,horse,images32/v3_07_horse_052.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_053,7,horse,images32/v3_07_horse_053.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_054,7,horse,images32/v3_07_horse_054.png,yes,no,Small pale horse with poorly resolved head/legs.,Hasib,Codex visual inspection
+v3_07_horse_055,7,horse,images32/v3_07_horse_055.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_056,7,horse,images32/v3_07_horse_056.png,yes,no,Dark frontal horse; head and class-specific silhouette poorly resolved.,Hasib,Codex visual inspection
+v3_07_horse_057,7,horse,images32/v3_07_horse_057.png,yes,no,Small white horse against dominant field/tree scene.,Hasib,Codex visual inspection
+v3_07_horse_058,7,horse,images32/v3_07_horse_058.png,yes,no,Extreme head crop plus fence occlusion; incomplete identity cues.,Hasib,Codex visual inspection
+v3_07_horse_059,7,horse,images32/v3_07_horse_059.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_060,7,horse,images32/v3_07_horse_060.png,yes,no,Head cropped above frame; body dominates.,Hasib,Codex visual inspection
+v3_07_horse_061,7,horse,images32/v3_07_horse_061.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_062,7,horse,images32/v3_07_horse_062.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_063,7,horse,images32/v3_07_horse_063.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_064,7,horse,images32/v3_07_horse_064.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_065,7,horse,images32/v3_07_horse_065.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_066,7,horse,images32/v3_07_horse_066.png,yes,no,Dark horse blends into dense background.,Hasib,Codex visual inspection
+v3_07_horse_067,7,horse,images32/v3_07_horse_067.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_068,7,horse,images32/v3_07_horse_068.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_069,7,horse,images32/v3_07_horse_069.png,yes,no,Head cropped outside right edge; mainly torso and legs remain.,Hasib,Codex visual inspection
+v3_07_horse_070,7,horse,images32/v3_07_horse_070.png,yes,no,Small frontal horse; class details weak at 32 pixels.,Hasib,Codex visual inspection
+v3_07_horse_071,7,horse,images32/v3_07_horse_071.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_072,7,horse,images32/v3_07_horse_072.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_073,7,horse,images32/v3_07_horse_073.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_074,7,horse,images32/v3_07_horse_074.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_075,7,horse,images32/v3_07_horse_075.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_076,7,horse,images32/v3_07_horse_076.png,yes,no,Extremely small horse in wide park scene.,Hasib,Codex visual inspection
+v3_07_horse_077,7,horse,images32/v3_07_horse_077.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_078,7,horse,images32/v3_07_horse_078.png,yes,no,Small strongly backlit horse merges with tree/fence background.,Hasib,Codex visual inspection
+v3_07_horse_079,7,horse,images32/v3_07_horse_079.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_080,7,horse,images32/v3_07_horse_080.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_081,7,horse,images32/v3_07_horse_081.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_082,7,horse,images32/v3_07_horse_082.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_083,7,horse,images32/v3_07_horse_083.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_084,7,horse,images32/v3_07_horse_084.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_085,7,horse,images32/v3_07_horse_085.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_086,7,horse,images32/v3_07_horse_086.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_087,7,horse,images32/v3_07_horse_087.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_088,7,horse,images32/v3_07_horse_088.png,yes,no,Head partly outside frame in grazing pose; class detail weak.,Hasib,Codex visual inspection
+v3_07_horse_089,7,horse,images32/v3_07_horse_089.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_090,7,horse,images32/v3_07_horse_090.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_091,7,horse,images32/v3_07_horse_091.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_092,7,horse,images32/v3_07_horse_092.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_093,7,horse,images32/v3_07_horse_093.png,yes,no,Small horse in wide wooded scene.,Hasib,Codex visual inspection
+v3_07_horse_094,7,horse,images32/v3_07_horse_094.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_095,7,horse,images32/v3_07_horse_095.png,yes,no,Small frontal horse; head/body details weak after resizing.,Hasib,Codex visual inspection
+v3_07_horse_096,7,horse,images32/v3_07_horse_096.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_097,7,horse,images32/v3_07_horse_097.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_098,7,horse,images32/v3_07_horse_098.png,yes,yes,Intended class recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_07_horse_099,7,horse,images32/v3_07_horse_099.png,yes,no,Upper head cropped outside frame; training copy emphasizes neck/torso.,Hasib,Codex visual inspection
+v3_08_ship_000,8,ship,images32/v3_08_ship_000.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_001,8,ship,images32/v3_08_ship_001.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_002,8,ship,images32/v3_08_ship_002.png,yes,no,Extreme right-edge crop; almost all training pixels are water or landscape.,Hasib,Codex visual inspection
+v3_08_ship_003,8,ship,images32/v3_08_ship_003.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_004,8,ship,images32/v3_08_ship_004.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_005,8,ship,images32/v3_08_ship_005.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_006,8,ship,images32/v3_08_ship_006.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_007,8,ship,images32/v3_08_ship_007.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_008,8,ship,images32/v3_08_ship_008.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_009,8,ship,images32/v3_08_ship_009.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_010,8,ship,images32/v3_08_ship_010.png,yes,no,Small partially cropped ship with weak hull detail at training resolution.,Hasib,Codex visual inspection
+v3_08_ship_011,8,ship,images32/v3_08_ship_011.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_012,8,ship,images32/v3_08_ship_012.png,yes,no,Small distant ferry in wide water scene.,Hasib,Codex visual inspection
+v3_08_ship_013,8,ship,images32/v3_08_ship_013.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_014,8,ship,images32/v3_08_ship_014.png,yes,no,Extreme container/hull close-up; whole-vessel outline is unclear at 32 pixels.,Hasib,Codex visual inspection
+v3_08_ship_015,8,ship,images32/v3_08_ship_015.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_016,8,ship,images32/v3_08_ship_016.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_017,8,ship,images32/v3_08_ship_017.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_018,8,ship,images32/v3_08_ship_018.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_019,8,ship,images32/v3_08_ship_019.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_020,8,ship,images32/v3_08_ship_020.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_021,8,ship,images32/v3_08_ship_021.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_022,8,ship,images32/v3_08_ship_022.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_023,8,ship,images32/v3_08_ship_023.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_024,8,ship,images32/v3_08_ship_024.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_025,8,ship,images32/v3_08_ship_025.png,yes,no,Cropped container wall and hull; weak complete-ship identity at training resolution.,Hasib,Codex visual inspection
+v3_08_ship_026,8,ship,images32/v3_08_ship_026.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_027,8,ship,images32/v3_08_ship_027.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_028,8,ship,images32/v3_08_ship_028.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_029,8,ship,images32/v3_08_ship_029.png,yes,no,Small frontal vessel with poorly resolved ship structure.,Hasib,Codex visual inspection
+v3_08_ship_030,8,ship,images32/v3_08_ship_030.png,yes,no,Cropped container wall; incomplete vessel outline.,Hasib,Codex visual inspection
+v3_08_ship_031,8,ship,images32/v3_08_ship_031.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_032,8,ship,images32/v3_08_ship_032.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_033,8,ship,images32/v3_08_ship_033.png,yes,no,Framed artwork rather than a natural ship photograph.,Hasib,Codex visual inspection
+v3_08_ship_034,8,ship,images32/v3_08_ship_034.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_035,8,ship,images32/v3_08_ship_035.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_036,8,ship,images32/v3_08_ship_036.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_037,8,ship,images32/v3_08_ship_037.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_038,8,ship,images32/v3_08_ship_038.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_039,8,ship,images32/v3_08_ship_039.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_040,8,ship,images32/v3_08_ship_040.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_041,8,ship,images32/v3_08_ship_041.png,yes,no,Tiny distant ferry; water and horizon dominate.,Hasib,Codex visual inspection
+v3_08_ship_042,8,ship,images32/v3_08_ship_042.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_043,8,ship,images32/v3_08_ship_043.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_044,8,ship,images32/v3_08_ship_044.png,yes,no,Thin partly cropped cargo vessel; class details weak after resizing.,Hasib,Codex visual inspection
+v3_08_ship_045,8,ship,images32/v3_08_ship_045.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_046,8,ship,images32/v3_08_ship_046.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_047,8,ship,images32/v3_08_ship_047.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_048,8,ship,images32/v3_08_ship_048.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_049,8,ship,images32/v3_08_ship_049.png,yes,no,Extreme partial-vessel crop; weak overall ship outline.,Hasib,Codex visual inspection
+v3_08_ship_050,8,ship,images32/v3_08_ship_050.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_051,8,ship,images32/v3_08_ship_051.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_052,8,ship,images32/v3_08_ship_052.png,yes,no,Extremely tiny dark ship on distant horizon.,Hasib,Codex visual inspection
+v3_08_ship_053,8,ship,images32/v3_08_ship_053.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_054,8,ship,images32/v3_08_ship_054.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_055,8,ship,images32/v3_08_ship_055.png,yes,no,Small distant frontal ship; few resolved class details.,Hasib,Codex visual inspection
+v3_08_ship_056,8,ship,images32/v3_08_ship_056.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_057,8,ship,images32/v3_08_ship_057.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_058,8,ship,images32/v3_08_ship_058.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_059,8,ship,images32/v3_08_ship_059.png,yes,no,Unusual overlapping bow/crane structure obscures a single coherent vessel.,Hasib,Codex visual inspection
+v3_08_ship_060,8,ship,images32/v3_08_ship_060.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_061,8,ship,images32/v3_08_ship_061.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_062,8,ship,images32/v3_08_ship_062.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_063,8,ship,images32/v3_08_ship_063.png,yes,no,Framed artwork rather than a natural ship photograph.,Hasib,Codex visual inspection
+v3_08_ship_064,8,ship,images32/v3_08_ship_064.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_065,8,ship,images32/v3_08_ship_065.png,yes,no,Vessel partly outside left edge and small in a wide scene.,Hasib,Codex visual inspection
+v3_08_ship_066,8,ship,images32/v3_08_ship_066.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_067,8,ship,images32/v3_08_ship_067.png,yes,no,View along deck rather than recognizable whole-vessel outline at training resolution.,Hasib,Codex visual inspection
+v3_08_ship_068,8,ship,images32/v3_08_ship_068.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_069,8,ship,images32/v3_08_ship_069.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_070,8,ship,images32/v3_08_ship_070.png,yes,no,Small partial cargo ship with weak hull outline.,Hasib,Codex visual inspection
+v3_08_ship_071,8,ship,images32/v3_08_ship_071.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_072,8,ship,images32/v3_08_ship_072.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_073,8,ship,images32/v3_08_ship_073.png,yes,no,Small distant sailboat against competing land/water background.,Hasib,Codex visual inspection
+v3_08_ship_074,8,ship,images32/v3_08_ship_074.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_075,8,ship,images32/v3_08_ship_075.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_076,8,ship,images32/v3_08_ship_076.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_077,8,ship,images32/v3_08_ship_077.png,yes,no,Very small distant vessel; landscape and water dominate.,Hasib,Codex visual inspection
+v3_08_ship_078,8,ship,images32/v3_08_ship_078.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_079,8,ship,images32/v3_08_ship_079.png,yes,no,Extreme close crop of ferry end; whole-vessel identity weak at 32 pixels.,Hasib,Codex visual inspection
+v3_08_ship_080,8,ship,images32/v3_08_ship_080.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_081,8,ship,images32/v3_08_ship_081.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_082,8,ship,images32/v3_08_ship_082.png,yes,no,Tiny distant vessel; open water dominates.,Hasib,Codex visual inspection
+v3_08_ship_083,8,ship,images32/v3_08_ship_083.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_084,8,ship,images32/v3_08_ship_084.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_085,8,ship,images32/v3_08_ship_085.png,yes,no,Thin partly cropped cargo vessel; weak class detail at training resolution.,Hasib,Codex visual inspection
+v3_08_ship_086,8,ship,images32/v3_08_ship_086.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_087,8,ship,images32/v3_08_ship_087.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_088,8,ship,images32/v3_08_ship_088.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_089,8,ship,images32/v3_08_ship_089.png,yes,no,Small cargo ship in wide sea scene.,Hasib,Codex visual inspection
+v3_08_ship_090,8,ship,images32/v3_08_ship_090.png,yes,no,Thin cropped cargo ship; limited complete-vessel outline.,Hasib,Codex visual inspection
+v3_08_ship_091,8,ship,images32/v3_08_ship_091.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_092,8,ship,images32/v3_08_ship_092.png,yes,no,Small distant ferry with poorly resolved shape.,Hasib,Codex visual inspection
+v3_08_ship_093,8,ship,images32/v3_08_ship_093.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_094,8,ship,images32/v3_08_ship_094.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_095,8,ship,images32/v3_08_ship_095.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_096,8,ship,images32/v3_08_ship_096.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_097,8,ship,images32/v3_08_ship_097.png,yes,no,Small low-profile ferry; class detail weak after resizing.,Hasib,Codex visual inspection
+v3_08_ship_098,8,ship,images32/v3_08_ship_098.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_099,8,ship,images32/v3_08_ship_099.png,yes,no,Small partially cropped cargo ship against busy shore background.,Hasib,Codex visual inspection
+v3_09_truck_000,9,truck,images32/v3_09_truck_000.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_001,9,truck,images32/v3_09_truck_001.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_002,9,truck,images32/v3_09_truck_002.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_003,9,truck,images32/v3_09_truck_003.png,yes,no,Cab/front cropped; cargo body dominates the 32-pixel copy.,Hasib,Codex visual inspection
+v3_09_truck_004,9,truck,images32/v3_09_truck_004.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_005,9,truck,images32/v3_09_truck_005.png,no,no,Van-like silhouette; truck identity uncertain at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_006,9,truck,images32/v3_09_truck_006.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_007,9,truck,images32/v3_09_truck_007.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_008,9,truck,images32/v3_09_truck_008.png,no,no,Delivery-van silhouette; truck identity uncertain at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_009,9,truck,images32/v3_09_truck_009.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_010,9,truck,images32/v3_09_truck_010.png,yes,no,Cab cropped at image edge; trailer dominates.,Hasib,Codex visual inspection
+v3_09_truck_011,9,truck,images32/v3_09_truck_011.png,yes,no,Pickup front cropped at image edge.,Hasib,Codex visual inspection
+v3_09_truck_012,9,truck,images32/v3_09_truck_012.png,yes,no,Distant subject too small for useful 32-pixel identity.,Hasib,Codex visual inspection
+v3_09_truck_013,9,truck,images32/v3_09_truck_013.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_014,9,truck,images32/v3_09_truck_014.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_015,9,truck,images32/v3_09_truck_015.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_016,9,truck,images32/v3_09_truck_016.png,yes,no,Multiple overlapping pickups obscure a single subject.,Hasib,Codex visual inspection
+v3_09_truck_017,9,truck,images32/v3_09_truck_017.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_018,9,truck,images32/v3_09_truck_018.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_019,9,truck,images32/v3_09_truck_019.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_020,9,truck,images32/v3_09_truck_020.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_021,9,truck,images32/v3_09_truck_021.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_022,9,truck,images32/v3_09_truck_022.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_023,9,truck,images32/v3_09_truck_023.png,yes,no,Trailer rear dominates; cab not recognizable at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_024,9,truck,images32/v3_09_truck_024.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_025,9,truck,images32/v3_09_truck_025.png,yes,no,Multiple overlapping vehicles and foreground crop.,Hasib,Codex visual inspection
+v3_09_truck_026,9,truck,images32/v3_09_truck_026.png,yes,no,Pickup front cropped at image edge.,Hasib,Codex visual inspection
+v3_09_truck_027,9,truck,images32/v3_09_truck_027.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_028,9,truck,images32/v3_09_truck_028.png,yes,no,Cargo body cropped at right edge.,Hasib,Codex visual inspection
+v3_09_truck_029,9,truck,images32/v3_09_truck_029.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_030,9,truck,images32/v3_09_truck_030.png,yes,no,Truck front cropped at left edge.,Hasib,Codex visual inspection
+v3_09_truck_031,9,truck,images32/v3_09_truck_031.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_032,9,truck,images32/v3_09_truck_032.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_033,9,truck,images32/v3_09_truck_033.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_034,9,truck,images32/v3_09_truck_034.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_035,9,truck,images32/v3_09_truck_035.png,yes,no,Distant subject too small at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_036,9,truck,images32/v3_09_truck_036.png,yes,no,Pickup rear cropped at right edge.,Hasib,Codex visual inspection
+v3_09_truck_037,9,truck,images32/v3_09_truck_037.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_038,9,truck,images32/v3_09_truck_038.png,yes,no,Multiple trucks; secondary truck cropped.,Hasib,Codex visual inspection
+v3_09_truck_039,9,truck,images32/v3_09_truck_039.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_040,9,truck,images32/v3_09_truck_040.png,yes,no,Truck front cropped at left edge.,Hasib,Codex visual inspection
+v3_09_truck_041,9,truck,images32/v3_09_truck_041.png,yes,no,Multiple overlapping cropped pickups.,Hasib,Codex visual inspection
+v3_09_truck_042,9,truck,images32/v3_09_truck_042.png,yes,no,Distant subject too small at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_043,9,truck,images32/v3_09_truck_043.png,no,no,Van-like vehicle; truck identity uncertain.,Hasib,Codex visual inspection
+v3_09_truck_044,9,truck,images32/v3_09_truck_044.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_045,9,truck,images32/v3_09_truck_045.png,yes,no,Truck front cropped at left edge.,Hasib,Codex visual inspection
+v3_09_truck_046,9,truck,images32/v3_09_truck_046.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_047,9,truck,images32/v3_09_truck_047.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_048,9,truck,images32/v3_09_truck_048.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_049,9,truck,images32/v3_09_truck_049.png,yes,no,Multiple overlapping trucks.,Hasib,Codex visual inspection
+v3_09_truck_050,9,truck,images32/v3_09_truck_050.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_051,9,truck,images32/v3_09_truck_051.png,yes,no,Pickup front cropped at left edge.,Hasib,Codex visual inspection
+v3_09_truck_052,9,truck,images32/v3_09_truck_052.png,yes,no,Distant truck too small at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_053,9,truck,images32/v3_09_truck_053.png,no,no,Bus-like vehicle rather than clear truck.,Hasib,Codex visual inspection
+v3_09_truck_054,9,truck,images32/v3_09_truck_054.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_055,9,truck,images32/v3_09_truck_055.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_056,9,truck,images32/v3_09_truck_056.png,yes,no,Pickup front cropped at left edge.,Hasib,Codex visual inspection
+v3_09_truck_057,9,truck,images32/v3_09_truck_057.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_058,9,truck,images32/v3_09_truck_058.png,yes,no,Rear cargo panel dominates; truck identity weak at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_059,9,truck,images32/v3_09_truck_059.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_060,9,truck,images32/v3_09_truck_060.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_061,9,truck,images32/v3_09_truck_061.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_062,9,truck,images32/v3_09_truck_062.png,no,no,Road scene with no visible truck.,Hasib,Codex visual inspection
+v3_09_truck_063,9,truck,images32/v3_09_truck_063.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_064,9,truck,images32/v3_09_truck_064.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_065,9,truck,images32/v3_09_truck_065.png,yes,no,Rear cargo body dominates; cab too small at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_066,9,truck,images32/v3_09_truck_066.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_067,9,truck,images32/v3_09_truck_067.png,yes,no,Tractor front cropped at left edge.,Hasib,Codex visual inspection
+v3_09_truck_068,9,truck,images32/v3_09_truck_068.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_069,9,truck,images32/v3_09_truck_069.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_070,9,truck,images32/v3_09_truck_070.png,yes,no,Truck front cropped at left edge.,Hasib,Codex visual inspection
+v3_09_truck_071,9,truck,images32/v3_09_truck_071.png,yes,no,Pickup ends cropped.,Hasib,Codex visual inspection
+v3_09_truck_072,9,truck,images32/v3_09_truck_072.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_073,9,truck,images32/v3_09_truck_073.png,yes,no,Rear cargo panel dominates; cab not recognizable at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_074,9,truck,images32/v3_09_truck_074.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_075,9,truck,images32/v3_09_truck_075.png,yes,no,Trailer dominates and cab cropped.,Hasib,Codex visual inspection
+v3_09_truck_076,9,truck,images32/v3_09_truck_076.png,yes,no,Pickup rear cropped at right edge.,Hasib,Codex visual inspection
+v3_09_truck_077,9,truck,images32/v3_09_truck_077.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_078,9,truck,images32/v3_09_truck_078.png,yes,no,Rear cargo body dominates; cab not recognizable at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_079,9,truck,images32/v3_09_truck_079.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_080,9,truck,images32/v3_09_truck_080.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_081,9,truck,images32/v3_09_truck_081.png,yes,no,Pickup front cropped at right edge.,Hasib,Codex visual inspection
+v3_09_truck_082,9,truck,images32/v3_09_truck_082.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_083,9,truck,images32/v3_09_truck_083.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_084,9,truck,images32/v3_09_truck_084.png,yes,no,Tractor rear cropped at right edge.,Hasib,Codex visual inspection
+v3_09_truck_085,9,truck,images32/v3_09_truck_085.png,yes,no,Truck cropped at left edge.,Hasib,Codex visual inspection
+v3_09_truck_086,9,truck,images32/v3_09_truck_086.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_087,9,truck,images32/v3_09_truck_087.png,yes,no,Trailer cropped at right edge.,Hasib,Codex visual inspection
+v3_09_truck_088,9,truck,images32/v3_09_truck_088.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_089,9,truck,images32/v3_09_truck_089.png,yes,no,Truck rear cropped at right edge.,Hasib,Codex visual inspection
+v3_09_truck_090,9,truck,images32/v3_09_truck_090.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_091,9,truck,images32/v3_09_truck_091.png,yes,no,Pickup front cropped at right edge.,Hasib,Codex visual inspection
+v3_09_truck_092,9,truck,images32/v3_09_truck_092.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_093,9,truck,images32/v3_09_truck_093.png,yes,no,Distant rear view loses useful truck identity at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_094,9,truck,images32/v3_09_truck_094.png,yes,no,Truck rear cropped at right edge.,Hasib,Codex visual inspection
+v3_09_truck_095,9,truck,images32/v3_09_truck_095.png,yes,no,Rear cargo panel dominates; cab not recognizable at 32 pixels.,Hasib,Codex visual inspection
+v3_09_truck_096,9,truck,images32/v3_09_truck_096.png,yes,no,Small pickup against dominant building background.,Hasib,Codex visual inspection
+v3_09_truck_097,9,truck,images32/v3_09_truck_097.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_09_truck_098,9,truck,images32/v3_09_truck_098.png,yes,no,Cargo body dominates; cab cropped at left edge.,Hasib,Codex visual inspection
+v3_09_truck_099,9,truck,images32/v3_09_truck_099.png,yes,yes,Truck identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection

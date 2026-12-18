@@ -1,0 +1,101 @@
+image_id,class_id,class_name,training_path,review_status,rejection_reason,reviewers,review_date
+00_airplane_000,0,airplane,images32/00_airplane_000.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+00_airplane_001,0,airplane,images32/00_airplane_001.png,reject,Distant airplane becomes a tiny dark streak at 32 x 32; class is unclear.,Codex (AI visual review; partner check pending),2026-11-29
+00_airplane_002,0,airplane,images32/00_airplane_002.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+00_airplane_003,0,airplane,images32/00_airplane_003.png,reject,Distant airplane loses its wing and body detail after resizing; runway dominates.,Codex (AI visual review; partner check pending),2026-11-29
+00_airplane_004,0,airplane,images32/00_airplane_004.png,reject,Airplane is too small over the water to identify reliably at 32 x 32.,Codex (AI visual review; partner check pending),2026-11-29
+00_airplane_005,0,airplane,images32/00_airplane_005.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+00_airplane_006,0,airplane,images32/00_airplane_006.png,reject,Very small airplane silhouette is lost in the background at training resolution.,Codex (AI visual review; partner check pending),2026-11-29
+00_airplane_007,0,airplane,images32/00_airplane_007.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+00_airplane_008,0,airplane,images32/00_airplane_008.png,reject,Distant red airplane loses its class-defining shape at 32 x 32.,Codex (AI visual review; partner check pending),2026-11-29
+00_airplane_009,0,airplane,images32/00_airplane_009.png,reject,Coastal scene shows a small boat-like object rather than a recognizable airplane.,Codex (AI visual review; partner check pending),2026-11-29
+01_automobile_000,1,automobile,images32/01_automobile_000.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+01_automobile_001,1,automobile,images32/01_automobile_001.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+01_automobile_002,1,automobile,images32/01_automobile_002.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+01_automobile_003,1,automobile,images32/01_automobile_003.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+01_automobile_004,1,automobile,images32/01_automobile_004.png,reject,Road and vegetation scene contains no recognizable car.,Codex (AI visual review; partner check pending),2026-11-29
+01_automobile_005,1,automobile,images32/01_automobile_005.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+01_automobile_006,1,automobile,images32/01_automobile_006.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+01_automobile_007,1,automobile,images32/01_automobile_007.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+01_automobile_008,1,automobile,images32/01_automobile_008.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+01_automobile_009,1,automobile,images32/01_automobile_009.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+02_bird_000,2,bird,images32/02_bird_000.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+02_bird_001,2,bird,images32/02_bird_001.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+02_bird_002,2,bird,images32/02_bird_002.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+02_bird_003,2,bird,images32/02_bird_003.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+02_bird_004,2,bird,images32/02_bird_004.png,reject,Distant bird becomes an indistinct dark mark in the landscape at 32 x 32.,Codex (AI visual review; partner check pending),2026-11-29
+02_bird_005,2,bird,images32/02_bird_005.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+02_bird_006,2,bird,images32/02_bird_006.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+02_bird_007,2,bird,images32/02_bird_007.png,reject,Flying bird is too small against the landscape to identify at training resolution.,Codex (AI visual review; partner check pending),2026-11-29
+02_bird_008,2,bird,images32/02_bird_008.png,reject,Tiny flying bird becomes an indistinct colored speck at 32 x 32.,Codex (AI visual review; partner check pending),2026-11-29
+02_bird_009,2,bird,images32/02_bird_009.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+03_cat_000,3,cat,images32/03_cat_000.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+03_cat_001,3,cat,images32/03_cat_001.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+03_cat_002,3,cat,images32/03_cat_002.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+03_cat_003,3,cat,images32/03_cat_003.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+03_cat_004,3,cat,images32/03_cat_004.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+03_cat_005,3,cat,images32/03_cat_005.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+03_cat_006,3,cat,images32/03_cat_006.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+03_cat_007,3,cat,images32/03_cat_007.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+03_cat_008,3,cat,images32/03_cat_008.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+03_cat_009,3,cat,images32/03_cat_009.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+04_deer_000,4,deer,images32/04_deer_000.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+04_deer_001,4,deer,images32/04_deer_001.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+04_deer_002,4,deer,images32/04_deer_002.png,reject,Animals have strongly distorted face and horn details with ambiguous deer/antelope-like identity.,Codex (AI visual review; partner check pending),2026-11-29
+04_deer_003,4,deer,images32/04_deer_003.png,reject,Distant deer loses clear legs and head detail against the forest at 32 x 32.,Codex (AI visual review; partner check pending),2026-11-29
+04_deer_004,4,deer,images32/04_deer_004.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+04_deer_005,4,deer,images32/04_deer_005.png,reject,Small deer is dominated by the meadow; class-defining detail is unclear at 32 x 32.,Codex (AI visual review; partner check pending),2026-11-29
+04_deer_006,4,deer,images32/04_deer_006.png,reject,Very small deer beside a large tree is not reliably identifiable after resizing.,Codex (AI visual review; partner check pending),2026-11-29
+04_deer_007,4,deer,images32/04_deer_007.png,reject,Partially cropped deer becomes a narrow indistinct shape at the left edge at 32 x 32.,Codex (AI visual review; partner check pending),2026-11-29
+04_deer_008,4,deer,images32/04_deer_008.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+04_deer_009,4,deer,images32/04_deer_009.png,reject,Image shows a person on a path rather than a recognizable deer.,Codex (AI visual review; partner check pending),2026-11-29
+05_dog_000,5,dog,images32/05_dog_000.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+05_dog_001,5,dog,images32/05_dog_001.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+05_dog_002,5,dog,images32/05_dog_002.png,reject,Distant rear-facing animal becomes an indistinct shape on the path at 32 x 32.,Codex (AI visual review; partner check pending),2026-11-29
+05_dog_003,5,dog,images32/05_dog_003.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+05_dog_004,5,dog,images32/05_dog_004.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+05_dog_005,5,dog,images32/05_dog_005.png,reject,Rear-facing dog has too little head and body detail at 32 x 32 to distinguish its class reliably.,Codex (AI visual review; partner check pending),2026-11-29
+05_dog_006,5,dog,images32/05_dog_006.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+05_dog_007,5,dog,images32/05_dog_007.png,reject,Dog is a tiny distant mark on the path and is lost after resizing.,Codex (AI visual review; partner check pending),2026-11-29
+05_dog_008,5,dog,images32/05_dog_008.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+05_dog_009,5,dog,images32/05_dog_009.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+06_frog_000,6,frog,images32/06_frog_000.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+06_frog_001,6,frog,images32/06_frog_001.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+06_frog_002,6,frog,images32/06_frog_002.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+06_frog_003,6,frog,images32/06_frog_003.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+06_frog_004,6,frog,images32/06_frog_004.png,reject,Small frog blends into the moss and loses recognizable body detail at 32 x 32.,Codex (AI visual review; partner check pending),2026-11-29
+06_frog_005,6,frog,images32/06_frog_005.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+06_frog_006,6,frog,images32/06_frog_006.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+06_frog_007,6,frog,images32/06_frog_007.png,reject,Water scene has no recognizable frog at training resolution.,Codex (AI visual review; partner check pending),2026-11-29
+06_frog_008,6,frog,images32/06_frog_008.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+06_frog_009,6,frog,images32/06_frog_009.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+07_horse_000,7,horse,images32/07_horse_000.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+07_horse_001,7,horse,images32/07_horse_001.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+07_horse_002,7,horse,images32/07_horse_002.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+07_horse_003,7,horse,images32/07_horse_003.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+07_horse_004,7,horse,images32/07_horse_004.png,reject,Small rear-facing horse loses distinguishing head and leg detail at 32 x 32.,Codex (AI visual review; partner check pending),2026-11-29
+07_horse_005,7,horse,images32/07_horse_005.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+07_horse_006,7,horse,images32/07_horse_006.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+07_horse_007,7,horse,images32/07_horse_007.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+07_horse_008,7,horse,images32/07_horse_008.png,reject,Fence and tree scene contains no recognizable horse.,Codex (AI visual review; partner check pending),2026-11-29
+07_horse_009,7,horse,images32/07_horse_009.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+08_ship_000,8,ship,images32/08_ship_000.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+08_ship_001,8,ship,images32/08_ship_001.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+08_ship_002,8,ship,images32/08_ship_002.png,reject,Vessel at the distant left edge becomes an indistinct light patch at 32 x 32.,Codex (AI visual review; partner check pending),2026-11-29
+08_ship_003,8,ship,images32/08_ship_003.png,reject,Distant bow-facing vessel loses its recognizable hull and cabin shape after resizing.,Codex (AI visual review; partner check pending),2026-11-29
+08_ship_004,8,ship,images32/08_ship_004.png,reject,Very distant dark vessel becomes a tiny silhouette with unclear class at 32 x 32.,Codex (AI visual review; partner check pending),2026-11-29
+08_ship_005,8,ship,images32/08_ship_005.png,reject,Distant sailboat becomes a tiny pale mark at the horizon after resizing.,Codex (AI visual review; partner check pending),2026-11-29
+08_ship_006,8,ship,images32/08_ship_006.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+08_ship_007,8,ship,images32/08_ship_007.png,reject,Low narrow vessel at the bottom blends into the shoreline at 32 x 32.,Codex (AI visual review; partner check pending),2026-11-29
+08_ship_008,8,ship,images32/08_ship_008.png,reject,Small sailboat loses recognizable vessel detail at 32 x 32.,Codex (AI visual review; partner check pending),2026-11-29
+08_ship_009,8,ship,images32/08_ship_009.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+09_truck_000,9,truck,images32/09_truck_000.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+09_truck_001,9,truck,images32/09_truck_001.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+09_truck_002,9,truck,images32/09_truck_002.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+09_truck_003,9,truck,images32/09_truck_003.png,reject,"Main vehicle is a panel van, making the intended CIFAR-10 truck label ambiguous.",Codex (AI visual review; partner check pending),2026-11-29
+09_truck_004,9,truck,images32/09_truck_004.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+09_truck_005,9,truck,images32/09_truck_005.png,reject,Road and landscape scene contains no recognizable truck.,Codex (AI visual review; partner check pending),2026-11-29
+09_truck_006,9,truck,images32/09_truck_006.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+09_truck_007,9,truck,images32/09_truck_007.png,reject,Two rear-facing truck/trailer shapes merge into small indistinct blocks at 32 x 32.,Codex (AI visual review; partner check pending),2026-11-29
+09_truck_008,9,truck,images32/09_truck_008.png,accept,,Codex (AI visual review; partner check pending),2026-11-29
+09_truck_009,9,truck,images32/09_truck_009.png,accept,,Codex (AI visual review; partner check pending),2026-11-29

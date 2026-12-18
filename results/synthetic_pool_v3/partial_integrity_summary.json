@@ -1,0 +1,10 @@
+{
+  "scope": "nine classes; truck recovery pending",
+  "attempts": 900,
+  "generated_images": 898,
+  "distinct_rgb_pixel_hashes": 898,
+  "quality_pass": 688,
+  "all_downloaded_class_zip_crc_pass": true,
+  "complete_pool": false,
+  "near_duplicate_similarity_measured": false
+}

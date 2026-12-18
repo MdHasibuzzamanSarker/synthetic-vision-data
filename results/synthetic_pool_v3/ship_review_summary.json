@@ -1,0 +1,21 @@
+{
+  "class": "ship",
+  "attempts": 100,
+  "generated": 100,
+  "generator_filtered": 0,
+  "zip_sha256": "b764dff48fee43535b509c418459dcc85efb0085069e89b4ff36a7f4965529f9",
+  "manifest_sha256": "5c59aac04fdd3af788c1eae8d163fe47fb6caabbb252b6afa2c644dc1eec281f",
+  "zip_crc_pass": true,
+  "all_image_hashes_dimensions_rgb_verified": true,
+  "review_complete": true,
+  "class_valid": 100,
+  "quality_pass": 72,
+  "quality_fail_generated": 28,
+  "contact_sheets_viewed": 5,
+  "additional_originals_viewed": [
+    "v3_08_ship_002"
+  ],
+  "responsible_project_reviewer": "Hasib",
+  "visual_inspection_recorded_by": "Codex",
+  "selected_for_training": false
+}

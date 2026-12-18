@@ -1,0 +1,11 @@
+{
+  "class": "automobile",
+  "attempts": 100,
+  "generated": 100,
+  "generator_filtered": 0,
+  "zip_sha256": "6cee9b7ba57a8c3944c5e09368102b9d1ca07f5c6c603d5b374a082566c460d3",
+  "manifest_sha256": "9fb0611d9b954a975d687dc343717a7d7f35ad874f861c45c272f1a5e8ee15b9",
+  "zip_crc_pass": true,
+  "all_image_hashes_dimensions_rgb_verified": true,
+  "review_complete": true
+}

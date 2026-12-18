@@ -1,0 +1,11 @@
+{
+  "class": "deer",
+  "attempts": 100,
+  "generated": 99,
+  "generator_filtered": 1,
+  "zip_sha256": "d3fd10682544fa0d15684440e34363411c6befc3f8368aff0a989f79ec31c5e7",
+  "manifest_sha256": "c5ed7070a8800f49e7f1130ae866aef05c7d93cc70889fb107d9cb06f9235e7a",
+  "zip_crc_pass": true,
+  "all_image_hashes_dimensions_rgb_verified": true,
+  "review_complete": true
+}

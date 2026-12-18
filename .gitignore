@@ -1,0 +1,41 @@
+# Local README and presentation
+/README.md
+/Can_Fake_Images_Improve_Real_Models.pdf
+/data/
+__pycache__/
+*.pyc
+
+# Local notebook outputs
+baseline_results/
+real_only_baseline_pilot.zip
+
+/synthetic_pilot_seed2026/
+
+synthetic_pilot_seed2026.zip
+
+# Synthetic batch-two and training smoke-test outputs
+/synthetic_pilot_v2_seed3026/
+synthetic_pilot_v2_seed3026.zip
+synthetic_smoke_results/
+synthetic_smoke_seed42.zip
+cifar10_synthetic_smoke_seed42.zip
+
+# Repeated pilot runtime outputs
+synthetic_repeat_results/
+synthetic_repeat_v2.zip
+cifar10_synthetic_repeat_v2.zip
+
+# Larger generation pool and amount/selection runtime outputs
+/synthetic_pool_v3/
+/synthetic_pool_v3_*.zip
+/amount_selection_results/
+/synthetic_amount_selection_v3.zip
+/cifar10_amount_selection_v3.zip
+
+# Fifteen-epoch runtime results and checkpoints
+/long_training_results/
+/cifar10_synthetic_long15.zip
+
+# Fixed-total replacement runtime outputs (images/checkpoints stay local)
+/replacement_results/
+/cifar10_replacement_*.zip

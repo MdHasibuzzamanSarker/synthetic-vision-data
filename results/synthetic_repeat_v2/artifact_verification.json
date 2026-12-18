@@ -1,0 +1,14 @@
+{
+  "verified_at_utc": "2026-11-29T21:16:36Z",
+  "archive": "~/Downloads/cifar10_synthetic_repeat_v2.zip",
+  "archive_bytes": 12491749,
+  "archive_sha256": "623fd859969b4ec53ac01fb59dc6ea3a55ca00c87a327356cd590931e9036add",
+  "zip_crc_verified": true,
+  "six_metric_logs_verified": true,
+  "six_checkpoints_present": true,
+  "checkpoints_independently_loaded_here": false,
+  "matching_initial_weights_within_each_seed": true,
+  "distinct_initial_weights_across_three_seeds": true,
+  "split_and_selection_match_repository": true,
+  "means_and_sample_sd_recomputed": true
+}

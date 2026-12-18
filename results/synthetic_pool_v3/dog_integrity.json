@@ -1,0 +1,11 @@
+{
+  "class": "dog",
+  "attempts": 100,
+  "generated": 100,
+  "generator_filtered": 0,
+  "zip_sha256": "d71be9086cc290c0c1d4f9c223745d16cd67e07005aee07e0e5e0e26ecd92efe",
+  "manifest_sha256": "ab6d0fb6c21032e862d412c22b5156b18739d14736c514dea1b52f25404ec4b2",
+  "zip_crc_pass": true,
+  "all_image_hashes_dimensions_rgb_verified": true,
+  "review_complete": true
+}

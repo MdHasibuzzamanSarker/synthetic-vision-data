@@ -1,0 +1,101 @@
+image_id,class_id,class_name,training_path,class_valid,quality_pass,notes,responsible_reviewer,prepared_by
+v3_08_ship_000,8,ship,images32/v3_08_ship_000.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_001,8,ship,images32/v3_08_ship_001.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_002,8,ship,images32/v3_08_ship_002.png,yes,no,Extreme right-edge crop; almost all training pixels are water or landscape.,Hasib,Codex visual inspection
+v3_08_ship_003,8,ship,images32/v3_08_ship_003.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_004,8,ship,images32/v3_08_ship_004.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_005,8,ship,images32/v3_08_ship_005.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_006,8,ship,images32/v3_08_ship_006.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_007,8,ship,images32/v3_08_ship_007.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_008,8,ship,images32/v3_08_ship_008.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_009,8,ship,images32/v3_08_ship_009.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_010,8,ship,images32/v3_08_ship_010.png,yes,no,Small partially cropped ship with weak hull detail at training resolution.,Hasib,Codex visual inspection
+v3_08_ship_011,8,ship,images32/v3_08_ship_011.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_012,8,ship,images32/v3_08_ship_012.png,yes,no,Small distant ferry in wide water scene.,Hasib,Codex visual inspection
+v3_08_ship_013,8,ship,images32/v3_08_ship_013.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_014,8,ship,images32/v3_08_ship_014.png,yes,no,Extreme container/hull close-up; whole-vessel outline is unclear at 32 pixels.,Hasib,Codex visual inspection
+v3_08_ship_015,8,ship,images32/v3_08_ship_015.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_016,8,ship,images32/v3_08_ship_016.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_017,8,ship,images32/v3_08_ship_017.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_018,8,ship,images32/v3_08_ship_018.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_019,8,ship,images32/v3_08_ship_019.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_020,8,ship,images32/v3_08_ship_020.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_021,8,ship,images32/v3_08_ship_021.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_022,8,ship,images32/v3_08_ship_022.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_023,8,ship,images32/v3_08_ship_023.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_024,8,ship,images32/v3_08_ship_024.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_025,8,ship,images32/v3_08_ship_025.png,yes,no,Cropped container wall and hull; weak complete-ship identity at training resolution.,Hasib,Codex visual inspection
+v3_08_ship_026,8,ship,images32/v3_08_ship_026.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_027,8,ship,images32/v3_08_ship_027.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_028,8,ship,images32/v3_08_ship_028.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_029,8,ship,images32/v3_08_ship_029.png,yes,no,Small frontal vessel with poorly resolved ship structure.,Hasib,Codex visual inspection
+v3_08_ship_030,8,ship,images32/v3_08_ship_030.png,yes,no,Cropped container wall; incomplete vessel outline.,Hasib,Codex visual inspection
+v3_08_ship_031,8,ship,images32/v3_08_ship_031.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_032,8,ship,images32/v3_08_ship_032.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_033,8,ship,images32/v3_08_ship_033.png,yes,no,Framed artwork rather than a natural ship photograph.,Hasib,Codex visual inspection
+v3_08_ship_034,8,ship,images32/v3_08_ship_034.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_035,8,ship,images32/v3_08_ship_035.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_036,8,ship,images32/v3_08_ship_036.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_037,8,ship,images32/v3_08_ship_037.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_038,8,ship,images32/v3_08_ship_038.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_039,8,ship,images32/v3_08_ship_039.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_040,8,ship,images32/v3_08_ship_040.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_041,8,ship,images32/v3_08_ship_041.png,yes,no,Tiny distant ferry; water and horizon dominate.,Hasib,Codex visual inspection
+v3_08_ship_042,8,ship,images32/v3_08_ship_042.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_043,8,ship,images32/v3_08_ship_043.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_044,8,ship,images32/v3_08_ship_044.png,yes,no,Thin partly cropped cargo vessel; class details weak after resizing.,Hasib,Codex visual inspection
+v3_08_ship_045,8,ship,images32/v3_08_ship_045.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_046,8,ship,images32/v3_08_ship_046.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_047,8,ship,images32/v3_08_ship_047.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_048,8,ship,images32/v3_08_ship_048.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_049,8,ship,images32/v3_08_ship_049.png,yes,no,Extreme partial-vessel crop; weak overall ship outline.,Hasib,Codex visual inspection
+v3_08_ship_050,8,ship,images32/v3_08_ship_050.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_051,8,ship,images32/v3_08_ship_051.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_052,8,ship,images32/v3_08_ship_052.png,yes,no,Extremely tiny dark ship on distant horizon.,Hasib,Codex visual inspection
+v3_08_ship_053,8,ship,images32/v3_08_ship_053.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_054,8,ship,images32/v3_08_ship_054.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_055,8,ship,images32/v3_08_ship_055.png,yes,no,Small distant frontal ship; few resolved class details.,Hasib,Codex visual inspection
+v3_08_ship_056,8,ship,images32/v3_08_ship_056.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_057,8,ship,images32/v3_08_ship_057.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_058,8,ship,images32/v3_08_ship_058.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_059,8,ship,images32/v3_08_ship_059.png,yes,no,Unusual overlapping bow/crane structure obscures a single coherent vessel.,Hasib,Codex visual inspection
+v3_08_ship_060,8,ship,images32/v3_08_ship_060.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_061,8,ship,images32/v3_08_ship_061.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_062,8,ship,images32/v3_08_ship_062.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_063,8,ship,images32/v3_08_ship_063.png,yes,no,Framed artwork rather than a natural ship photograph.,Hasib,Codex visual inspection
+v3_08_ship_064,8,ship,images32/v3_08_ship_064.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_065,8,ship,images32/v3_08_ship_065.png,yes,no,Vessel partly outside left edge and small in a wide scene.,Hasib,Codex visual inspection
+v3_08_ship_066,8,ship,images32/v3_08_ship_066.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_067,8,ship,images32/v3_08_ship_067.png,yes,no,View along deck rather than recognizable whole-vessel outline at training resolution.,Hasib,Codex visual inspection
+v3_08_ship_068,8,ship,images32/v3_08_ship_068.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_069,8,ship,images32/v3_08_ship_069.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_070,8,ship,images32/v3_08_ship_070.png,yes,no,Small partial cargo ship with weak hull outline.,Hasib,Codex visual inspection
+v3_08_ship_071,8,ship,images32/v3_08_ship_071.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_072,8,ship,images32/v3_08_ship_072.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_073,8,ship,images32/v3_08_ship_073.png,yes,no,Small distant sailboat against competing land/water background.,Hasib,Codex visual inspection
+v3_08_ship_074,8,ship,images32/v3_08_ship_074.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_075,8,ship,images32/v3_08_ship_075.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_076,8,ship,images32/v3_08_ship_076.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_077,8,ship,images32/v3_08_ship_077.png,yes,no,Very small distant vessel; landscape and water dominate.,Hasib,Codex visual inspection
+v3_08_ship_078,8,ship,images32/v3_08_ship_078.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_079,8,ship,images32/v3_08_ship_079.png,yes,no,Extreme close crop of ferry end; whole-vessel identity weak at 32 pixels.,Hasib,Codex visual inspection
+v3_08_ship_080,8,ship,images32/v3_08_ship_080.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_081,8,ship,images32/v3_08_ship_081.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_082,8,ship,images32/v3_08_ship_082.png,yes,no,Tiny distant vessel; open water dominates.,Hasib,Codex visual inspection
+v3_08_ship_083,8,ship,images32/v3_08_ship_083.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_084,8,ship,images32/v3_08_ship_084.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_085,8,ship,images32/v3_08_ship_085.png,yes,no,Thin partly cropped cargo vessel; weak class detail at training resolution.,Hasib,Codex visual inspection
+v3_08_ship_086,8,ship,images32/v3_08_ship_086.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_087,8,ship,images32/v3_08_ship_087.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_088,8,ship,images32/v3_08_ship_088.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_089,8,ship,images32/v3_08_ship_089.png,yes,no,Small cargo ship in wide sea scene.,Hasib,Codex visual inspection
+v3_08_ship_090,8,ship,images32/v3_08_ship_090.png,yes,no,Thin cropped cargo ship; limited complete-vessel outline.,Hasib,Codex visual inspection
+v3_08_ship_091,8,ship,images32/v3_08_ship_091.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_092,8,ship,images32/v3_08_ship_092.png,yes,no,Small distant ferry with poorly resolved shape.,Hasib,Codex visual inspection
+v3_08_ship_093,8,ship,images32/v3_08_ship_093.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_094,8,ship,images32/v3_08_ship_094.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_095,8,ship,images32/v3_08_ship_095.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_096,8,ship,images32/v3_08_ship_096.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_097,8,ship,images32/v3_08_ship_097.png,yes,no,Small low-profile ferry; class detail weak after resizing.,Hasib,Codex visual inspection
+v3_08_ship_098,8,ship,images32/v3_08_ship_098.png,yes,yes,Ship identity recognizable in original thumbnail and actual 32-pixel copy; no severe identity-obscuring issue flagged.,Hasib,Codex visual inspection
+v3_08_ship_099,8,ship,images32/v3_08_ship_099.png,yes,no,Small partially cropped cargo ship against busy shore background.,Hasib,Codex visual inspection

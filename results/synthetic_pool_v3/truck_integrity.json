@@ -1,0 +1,21 @@
+{
+  "class_name": "truck",
+  "attempts": 100,
+  "generated": 100,
+  "generator_filtered": 0,
+  "zip_sha256": "54209d3ce3ee3eb2be96101b6f2e5791f0040e8d79bd1044b63f9f0d63fab66d",
+  "recovery_audit_sha256": "25ff75e015c21b71e57d0c1289b31fe68450344f78beb722250116c7fde276d8",
+  "manifest_sha256": "51732eaff06c911b7dca4cb5f959c0dc5dd47a45a19e638d808a0ffae64e6e45",
+  "zip_crc_pass": true,
+  "all_image_hashes_dimensions_rgb_verified": true,
+  "review_complete": true,
+  "class_valid": 95,
+  "quality_pass": 54,
+  "quality_fail_generated": 46,
+  "contact_sheets_viewed": 5,
+  "additional_originals_viewed": [],
+  "responsible_project_reviewer": "Hasib",
+  "visual_inspection_recorded_by": "Codex",
+  "selected_for_training": false,
+  "recovery_execution": true
+}
